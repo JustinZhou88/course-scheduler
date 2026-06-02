@@ -1,0 +1,4219 @@
+{
+  "潘登_08080": {
+    "teacher_name": "潘登",
+    "teacher_code": "08080",
+    "avg_rating": 1.75,
+    "review_count": 4,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 1,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 1,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 1,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "BRUCE WAYNE ALLRED_2500334": {
+    "teacher_name": "BRUCE WAYNE ALLRED",
+    "teacher_code": "2500334",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无评教数据"
+  },
+  "李夷_24022": {
+    "teacher_name": "李夷",
+    "teacher_code": "24022",
+    "avg_rating": 4.333333333333333,
+    "review_count": 3,
+    "reviews": [
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 3,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 3,
+          "disapproves": 2,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "孙丹_00795": {
+    "teacher_name": "孙丹",
+    "teacher_code": "00795",
+    "avg_rating": 3.0,
+    "review_count": 1,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "周婕_89740": {
+    "teacher_name": "周婕",
+    "teacher_code": "89740",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无评教数据"
+  },
+  "DONNA LYNN ALLRED_2500335": {
+    "teacher_name": "DONNA LYNN ALLRED",
+    "teacher_code": "2500335",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无评教数据"
+  },
+  "郭海燕_88144": {
+    "teacher_name": "郭海燕",
+    "teacher_code": "88144",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无评教数据"
+  },
+  "汪洁_00750": {
+    "teacher_name": "汪洁",
+    "teacher_code": "00750",
+    "avg_rating": 4.5,
+    "review_count": 4,
+    "reviews": [
+      {
+        "semester": "2023-2024第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 4,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "高海燕_97795": {
+    "teacher_name": "高海燕",
+    "teacher_code": "97795",
+    "avg_rating": 4.0,
+    "review_count": 1,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "张兴旺_98064": {
+    "teacher_name": "张兴旺",
+    "teacher_code": "98064",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无评教数据"
+  },
+  "李兴文_02126": {
+    "teacher_name": "李兴文",
+    "teacher_code": "02126",
+    "avg_rating": 4.5,
+    "review_count": 8,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 3,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 1,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 1,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "刘宇翔_00794": {
+    "teacher_name": "刘宇翔",
+    "teacher_code": "00794",
+    "avg_rating": 4.75,
+    "review_count": 4,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "陈亚萍_00791": {
+    "teacher_name": "陈亚萍",
+    "teacher_code": "00791",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "陈靖_04053": {
+    "teacher_name": "陈靖",
+    "teacher_code": "04053",
+    "avg_rating": 4.636363636363637,
+    "review_count": 11,
+    "reviews": [
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 2,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "张锦龙_11125": {
+    "teacher_name": "张锦龙",
+    "teacher_code": "11125",
+    "avg_rating": 3.0,
+    "review_count": 1,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "王占山_01048": {
+    "teacher_name": "王占山",
+    "teacher_code": "01048",
+    "avg_rating": 3.0,
+    "review_count": 6,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 1,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2023-2024第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 3,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 2,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 2,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 1,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "刘要稳_04197": {
+    "teacher_name": "刘要稳",
+    "teacher_code": "04197",
+    "avg_rating": 3.2857142857142856,
+    "review_count": 7,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 1,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 2,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 1,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 1,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "贾晓玲_05033": {
+    "teacher_name": "贾晓玲",
+    "teacher_code": "05033",
+    "avg_rating": 5.0,
+    "review_count": 6,
+    "reviews": [
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 12,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2023-2024第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "许静平_09085": {
+    "teacher_name": "许静平",
+    "teacher_code": "09085",
+    "avg_rating": 4.611111111111111,
+    "review_count": 18,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 6,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2023-2024第二学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2023-2024第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2023-2024第二学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "羊亚平_94069": {
+    "teacher_name": "羊亚平",
+    "teacher_code": "94069",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无评教数据"
+  },
+  "曲圣卿_14138": {
+    "teacher_name": "曲圣卿",
+    "teacher_code": "14138",
+    "avg_rating": 4.666666666666667,
+    "review_count": 3,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "周翔_90750": {
+    "teacher_name": "周翔",
+    "teacher_code": "90750",
+    "avg_rating": 3.0,
+    "review_count": 1,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "全九清_96750": {
+    "teacher_name": "全九清",
+    "teacher_code": "96750",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "杨皓_16069": {
+    "teacher_name": "杨皓",
+    "teacher_code": "16069",
+    "avg_rating": 5.0,
+    "review_count": 3,
+    "reviews": [
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "徐春阳_17107": {
+    "teacher_name": "徐春阳",
+    "teacher_code": "17107",
+    "avg_rating": 4.875,
+    "review_count": 8,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "冯坚_91786": {
+    "teacher_name": "冯坚",
+    "teacher_code": "91786",
+    "avg_rating": 4.0,
+    "review_count": 1,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "郭晓珍_11105": {
+    "teacher_name": "郭晓珍",
+    "teacher_code": "11105",
+    "avg_rating": 3.6666666666666665,
+    "review_count": 3,
+    "reviews": [
+      {
+        "semester": "2023-2024第二学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2023-2024第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "卢伟华_88428": {
+    "teacher_name": "卢伟华",
+    "teacher_code": "88428",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "刘宗麒_21129": {
+    "teacher_name": "刘宗麒",
+    "teacher_code": "21129",
+    "avg_rating": 5.0,
+    "review_count": 1,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "沈寅豪_11089": {
+    "teacher_name": "沈寅豪",
+    "teacher_code": "11089",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "冯辉_93761": {
+    "teacher_name": "冯辉",
+    "teacher_code": "93761",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "高文倩_94423": {
+    "teacher_name": "高文倩",
+    "teacher_code": "94423",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "孙倩_16071": {
+    "teacher_name": "孙倩",
+    "teacher_code": "16071",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "黄剑_90081": {
+    "teacher_name": "黄剑",
+    "teacher_code": "90081",
+    "avg_rating": 4.0,
+    "review_count": 4,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 1,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2023-2024第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "刘佳宁_21137": {
+    "teacher_name": "刘佳宁",
+    "teacher_code": "21137",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "卢天凤_02110": {
+    "teacher_name": "卢天凤",
+    "teacher_code": "02110",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "王培善_91088": {
+    "teacher_name": "王培善",
+    "teacher_code": "91088",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "朱闻欣_13133": {
+    "teacher_name": "朱闻欣",
+    "teacher_code": "13133",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "陈景源_92168": {
+    "teacher_name": "陈景源",
+    "teacher_code": "92168",
+    "avg_rating": 5.0,
+    "review_count": 5,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "詹炜_93762": {
+    "teacher_name": "詹炜",
+    "teacher_code": "93762",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "巩兴红_18072": {
+    "teacher_name": "巩兴红",
+    "teacher_code": "18072",
+    "avg_rating": 5.0,
+    "review_count": 1,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "冯敏_99734": {
+    "teacher_name": "冯敏",
+    "teacher_code": "99734",
+    "avg_rating": 1.6666666666666667,
+    "review_count": 3,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 2,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 2,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2023-2024第一学期",
+        "rating": 1,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "顾云_21136": {
+    "teacher_name": "顾云",
+    "teacher_code": "21136",
+    "avg_rating": 5.0,
+    "review_count": 8,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "张铖_13011": {
+    "teacher_name": "张铖",
+    "teacher_code": "13011",
+    "avg_rating": 5.0,
+    "review_count": 2,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "李彬_10094": {
+    "teacher_name": "李彬",
+    "teacher_code": "10094",
+    "avg_rating": 4.333333333333333,
+    "review_count": 3,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "别蓁蓁_01095": {
+    "teacher_name": "别蓁蓁",
+    "teacher_code": "01095",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "季斌_19079": {
+    "teacher_name": "季斌",
+    "teacher_code": "19079",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "孙天然_17111": {
+    "teacher_name": "孙天然",
+    "teacher_code": "17111",
+    "avg_rating": 4.666666666666667,
+    "review_count": 3,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 4,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "汪立新_13164": {
+    "teacher_name": "汪立新",
+    "teacher_code": "13164",
+    "avg_rating": 4.5,
+    "review_count": 2,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "虞智杰_21165": {
+    "teacher_name": "虞智杰",
+    "teacher_code": "21165",
+    "avg_rating": 5.0,
+    "review_count": 1,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "王欢_21139": {
+    "teacher_name": "王欢",
+    "teacher_code": "21139",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "徐左_15047": {
+    "teacher_name": "徐左",
+    "teacher_code": "15047",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "陈妮_13127": {
+    "teacher_name": "陈妮",
+    "teacher_code": "13127",
+    "avg_rating": 4.666666666666667,
+    "review_count": 3,
+    "reviews": [
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 4,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "陆亦农_86144": {
+    "teacher_name": "陆亦农",
+    "teacher_code": "86144",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "徐业栋_88104": {
+    "teacher_name": "徐业栋",
+    "teacher_code": "88104",
+    "avg_rating": 5.0,
+    "review_count": 3,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 1,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "贺云飞_87154": {
+    "teacher_name": "贺云飞",
+    "teacher_code": "87154",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "冯琳琳_10098": {
+    "teacher_name": "冯琳琳",
+    "teacher_code": "10098",
+    "avg_rating": 5.0,
+    "review_count": 4,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "张文佳_19098": {
+    "teacher_name": "张文佳",
+    "teacher_code": "19098",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "庞佳颖_13171": {
+    "teacher_name": "庞佳颖",
+    "teacher_code": "13171",
+    "avg_rating": 5.0,
+    "review_count": 6,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "钟声_18078": {
+    "teacher_name": "钟声",
+    "teacher_code": "18078",
+    "avg_rating": 4.75,
+    "review_count": 4,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2023-2024第二学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "于正直_21138": {
+    "teacher_name": "于正直",
+    "teacher_code": "21138",
+    "avg_rating": 4.375,
+    "review_count": 8,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 1,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 2,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 2,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "王静_00769": {
+    "teacher_name": "王静",
+    "teacher_code": "00769",
+    "avg_rating": 4.0,
+    "review_count": 4,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 2,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "刘敏_97756": {
+    "teacher_name": "刘敏",
+    "teacher_code": "97756",
+    "avg_rating": 5.0,
+    "review_count": 2,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "巩明_92878": {
+    "teacher_name": "巩明",
+    "teacher_code": "92878",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "刘红_99080": {
+    "teacher_name": "刘红",
+    "teacher_code": "99080",
+    "avg_rating": 5.0,
+    "review_count": 3,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 3,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "唐奕_20003": {
+    "teacher_name": "唐奕",
+    "teacher_code": "20003",
+    "avg_rating": 5.0,
+    "review_count": 1,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "邹凝祥_85668": {
+    "teacher_name": "邹凝祥",
+    "teacher_code": "85668",
+    "avg_rating": 4.5,
+    "review_count": 4,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 3,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "周意男_15045": {
+    "teacher_name": "周意男",
+    "teacher_code": "15045",
+    "avg_rating": 5.0,
+    "review_count": 3,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "孙亦峰_94775": {
+    "teacher_name": "孙亦峰",
+    "teacher_code": "94775",
+    "avg_rating": 4.333333333333333,
+    "review_count": 3,
+    "reviews": [
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 3,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 1,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "叶宇_92153": {
+    "teacher_name": "叶宇",
+    "teacher_code": "92153",
+    "avg_rating": 5.0,
+    "review_count": 1,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "王小鹏_93101": {
+    "teacher_name": "王小鹏",
+    "teacher_code": "93101",
+    "avg_rating": 5.0,
+    "review_count": 7,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 6,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "杜长宏_16070": {
+    "teacher_name": "杜长宏",
+    "teacher_code": "16070",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "陈颐清_96749": {
+    "teacher_name": "陈颐清",
+    "teacher_code": "96749",
+    "avg_rating": 4.857142857142857,
+    "review_count": 7,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "李俊_13088": {
+    "teacher_name": "李俊",
+    "teacher_code": "13088",
+    "avg_rating": 1.0,
+    "review_count": 1,
+    "reviews": [
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 1,
+        "content": "",
+        "reactions": {
+          "approves": 5,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "王治国_01099": {
+    "teacher_name": "王治国",
+    "teacher_code": "01099",
+    "avg_rating": 1.0,
+    "review_count": 1,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 1,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "方恺_04189": {
+    "teacher_name": "方恺",
+    "teacher_code": "04189",
+    "avg_rating": 1.0,
+    "review_count": 1,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 1,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 1,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "王风丽_05106": {
+    "teacher_name": "王风丽",
+    "teacher_code": "05106",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "马艳_06044": {
+    "teacher_name": "马艳",
+    "teacher_code": "06044",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "张建卫_09135": {
+    "teacher_name": "张建卫",
+    "teacher_code": "09135",
+    "avg_rating": 2.0,
+    "review_count": 4,
+    "reviews": [
+      {
+        "semester": "2022-2023第二学期",
+        "rating": 2,
+        "content": "",
+        "reactions": {
+          "approves": 4,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2023-2024第二学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 4,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 1,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 2,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "张宇钟_10121": {
+    "teacher_name": "张宇钟",
+    "teacher_code": "10121",
+    "avg_rating": 3.857142857142857,
+    "review_count": 7,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 2,
+        "content": "",
+        "reactions": {
+          "approves": 3,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2023-2024第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "李云云_13516": {
+    "teacher_name": "李云云",
+    "teacher_code": "13516",
+    "avg_rating": 4.333333333333333,
+    "review_count": 6,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "于婷婷_18117": {
+    "teacher_name": "于婷婷",
+    "teacher_code": "18117",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "刘斐_25105": {
+    "teacher_name": "刘斐",
+    "teacher_code": "25105",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无评教数据"
+  },
+  "蒋涵文_25106": {
+    "teacher_name": "蒋涵文",
+    "teacher_code": "25106",
+    "avg_rating": 5.0,
+    "review_count": 1,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "魏振博_25214": {
+    "teacher_name": "魏振博",
+    "teacher_code": "25214",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无评教数据"
+  },
+  "倪晨_94773": {
+    "teacher_name": "倪晨",
+    "teacher_code": "94773",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "赵敏_99106": {
+    "teacher_name": "赵敏",
+    "teacher_code": "99106",
+    "avg_rating": 3.0,
+    "review_count": 4,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 2,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 2,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2023-2024第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "刘骞_11102": {
+    "teacher_name": "刘骞",
+    "teacher_code": "11102",
+    "avg_rating": 4.0,
+    "review_count": 1,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "苟利武_23128": {
+    "teacher_name": "苟利武",
+    "teacher_code": "23128",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "江烜_23139": {
+    "teacher_name": "江烜",
+    "teacher_code": "23139",
+    "avg_rating": 4.75,
+    "review_count": 4,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 7,
+          "disapproves": 1,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 5,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 3,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 1,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "孙小金_02074": {
+    "teacher_name": "孙小金",
+    "teacher_code": "02074",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "姚玉红_01067": {
+    "teacher_name": "姚玉红",
+    "teacher_code": "01067",
+    "avg_rating": 5.0,
+    "review_count": 1,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "王凌凌_98725": {
+    "teacher_name": "王凌凌",
+    "teacher_code": "98725",
+    "avg_rating": 3.0,
+    "review_count": 1,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "方雅静_08046": {
+    "teacher_name": "方雅静",
+    "teacher_code": "08046",
+    "avg_rating": 3.0,
+    "review_count": 5,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 7,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 1,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 1,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 1,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "苏娜_15139": {
+    "teacher_name": "苏娜",
+    "teacher_code": "15139",
+    "avg_rating": 3.0,
+    "review_count": 2,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 2,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "马林海_06069": {
+    "teacher_name": "马林海",
+    "teacher_code": "06069",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "岑余璐_15140": {
+    "teacher_name": "岑余璐",
+    "teacher_code": "15140",
+    "avg_rating": 3.5,
+    "review_count": 6,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 2,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "李睿_02092": {
+    "teacher_name": "李睿",
+    "teacher_code": "02092",
+    "avg_rating": 4.666666666666667,
+    "review_count": 6,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 3,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 2,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "刘涛_04219": {
+    "teacher_name": "刘涛",
+    "teacher_code": "04219",
+    "avg_rating": 4.0,
+    "review_count": 3,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "弓昭民_23145": {
+    "teacher_name": "弓昭民",
+    "teacher_code": "23145",
+    "avg_rating": 5.0,
+    "review_count": 2,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 1,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "林秋琴_08055": {
+    "teacher_name": "林秋琴",
+    "teacher_code": "08055",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "葛蕾_18049": {
+    "teacher_name": "葛蕾",
+    "teacher_code": "18049",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无评教数据"
+  },
+  "克热木·阿布都米吉提_18030": {
+    "teacher_name": "克热木·阿布都米吉提",
+    "teacher_code": "18030",
+    "avg_rating": 5.0,
+    "review_count": 3,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "罗烨_16050": {
+    "teacher_name": "罗烨",
+    "teacher_code": "16050",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "张小凡_17048": {
+    "teacher_name": "张小凡",
+    "teacher_code": "17048",
+    "avg_rating": 5.0,
+    "review_count": 8,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 3,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "王锐_22205": {
+    "teacher_name": "王锐",
+    "teacher_code": "22205",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "柯萌_20093": {
+    "teacher_name": "柯萌",
+    "teacher_code": "20093",
+    "avg_rating": 4.75,
+    "review_count": 8,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 4,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 4,
+          "disapproves": 3,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 3,
+          "disapproves": 1,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 1,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 1,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 2,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "张茂钰_19061": {
+    "teacher_name": "张茂钰",
+    "teacher_code": "19061",
+    "avg_rating": 5.0,
+    "review_count": 3,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "蔡淞任_20130": {
+    "teacher_name": "蔡淞任",
+    "teacher_code": "20130",
+    "avg_rating": 4.444444444444445,
+    "review_count": 9,
+    "reviews": [
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 14,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 4,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 3,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 1,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 1,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 3,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "王平_16162": {
+    "teacher_name": "王平",
+    "teacher_code": "16162",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无详细评论"
+  },
+  "杨冉_24178": {
+    "teacher_name": "杨冉",
+    "teacher_code": "24178",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无评教数据"
+  },
+  "李春敏_12211": {
+    "teacher_name": "李春敏",
+    "teacher_code": "12211",
+    "avg_rating": 3.4,
+    "review_count": 5,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 2,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "杨小勇_10026": {
+    "teacher_name": "杨小勇",
+    "teacher_code": "10026",
+    "avg_rating": 4.333333333333333,
+    "review_count": 6,
+    "reviews": [
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "李振_11138": {
+    "teacher_name": "李振",
+    "teacher_code": "11138",
+    "avg_rating": 3.0,
+    "review_count": 5,
+    "reviews": [
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 2,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2023-2024第二学期",
+        "rating": 2,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "梁冰洋_20028": {
+    "teacher_name": "梁冰洋",
+    "teacher_code": "20028",
+    "avg_rating": 4.0,
+    "review_count": 7,
+    "reviews": [
+      {
+        "semester": "2023-2024第一学期",
+        "rating": 1,
+        "content": "",
+        "reactions": {
+          "approves": 4,
+          "disapproves": 1,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 3,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 3,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "施炫伶_25050": {
+    "teacher_name": "施炫伶",
+    "teacher_code": "25050",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无评教数据"
+  },
+  "苏开贵_91787": {
+    "teacher_name": "苏开贵",
+    "teacher_code": "91787",
+    "avg_rating": 4.647058823529412,
+    "review_count": 17,
+    "reviews": [
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 6,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 4,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 3,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 3,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 2,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 1,
+          "disapproves": 1,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2025-2026第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 4,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 2,
+        "content": "",
+        "reactions": {
+          "approves": 0,
+          "disapproves": 2,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "袁芃_17133": {
+    "teacher_name": "袁芃",
+    "teacher_code": "17133",
+    "avg_rating": 5.0,
+    "review_count": 3,
+    "reviews": [
+      {
+        "semester": "2024-2025第一学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 6,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 3,
+          "disapproves": 0,
+          "reaction": null
+        }
+      },
+      {
+        "semester": "2024-2025第二学期",
+        "rating": 5,
+        "content": "",
+        "reactions": {
+          "approves": 3,
+          "disapproves": 0,
+          "reaction": null
+        }
+      }
+    ],
+    "summary": "暂无详细评论"
+  },
+  "金佳_18116": {
+    "teacher_name": "金佳",
+    "teacher_code": "18116",
+    "avg_rating": 0.0,
+    "review_count": 0,
+    "reviews": [],
+    "summary": "暂无评教数据"
+  }
+}

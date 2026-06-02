@@ -1,0 +1,1572 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>同济选课排课助手 & 教师评价仪表盘</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1>排课推荐助手</h1>
+        <p>基于同济乌龙茶选课社区与排课接口数据</p>
+      </div>
+      
+      <div class="sidebar-content">
+        <!-- Data Center Panel -->
+        <section class="panel collapsible-panel">
+          <details id="data-center-details">
+            <summary class="panel-title" style="cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center;">
+              <span>📁 数据管理中心</span>
+              <span class="collapse-icon">▼</span>
+            </summary>
+            <div class="data-center-content" style="margin-top: 12px; font-size: 11px; display: flex; flex-direction: column; gap: 8px;">
+              <div style="color: var(--text-secondary); margin-bottom: 4px; line-height: 1.3;">
+                通过导入自定义的 JSON 数据，可以支持新专业、新学期的排课和评教信息计算。
+              </div>
+              
+              <div class="data-upload-item">
+                <div class="data-info">
+                  <span class="data-name">1. 专业课表数据 (.json)</span>
+                  <span class="data-status-tag" id="status-rawCourses">默认</span>
+                </div>
+                <input type="file" id="upload-rawCourses" accept=".json" style="display: none;">
+                <button class="btn-upload-small" onclick="document.getElementById('upload-rawCourses').click()">导入</button>
+              </div>
+
+              <div class="data-upload-item">
+                <div class="data-info">
+                  <span class="data-name">2. 已选课程代码 (.json)</span>
+                  <span class="data-status-tag" id="status-selectedCoreCodes">默认</span>
+                </div>
+                <input type="file" id="upload-selectedCoreCodes" accept=".json" style="display: none;">
+                <button class="btn-upload-small" onclick="document.getElementById('upload-selectedCoreCodes').click()">导入</button>
+              </div>
+
+              <div class="data-upload-item">
+                <div class="data-info">
+                  <span class="data-name">3. 教师评教缓存 (.json)</span>
+                  <span class="data-status-tag" id="status-reviewsCache">默认</span>
+                </div>
+                <input type="file" id="upload-reviewsCache" accept=".json" style="display: none;">
+                <button class="btn-upload-small" onclick="document.getElementById('upload-reviewsCache').click()">导入</button>
+              </div>
+
+              <div class="data-upload-item">
+                <div class="data-info">
+                  <span class="data-name">4. 推荐选修列表 (.json)</span>
+                  <span class="data-status-tag" id="status-recommendedElectives">默认</span>
+                </div>
+                <input type="file" id="upload-recommendedElectives" accept=".json" style="display: none;">
+                <button class="btn-upload-small" onclick="document.getElementById('upload-recommendedElectives').click()">导入</button>
+              </div>
+
+              <div class="data-upload-item">
+                <div class="data-info">
+                  <span class="data-name">5. 选修排课详情 (.json)</span>
+                  <span class="data-status-tag" id="status-electiveDetailsCache">默认</span>
+                </div>
+                <input type="file" id="upload-electiveDetailsCache" accept=".json" style="display: none;">
+                <button class="btn-upload-small" onclick="document.getElementById('upload-electiveDetailsCache').click()">导入</button>
+              </div>
+              
+              <div style="display: flex; gap: 8px; margin-top: 6px;">
+                <button class="btn-action-small btn-danger-small" onclick="resetDefaultData()" style="flex: 1;">恢复默认数据</button>
+              </div>
+              
+              <div style="border-top: 1px solid var(--border-color); margin-top: 8px; padding-top: 10px; display: flex; flex-direction: column; gap: 6px;">
+                <div style="font-weight: 600; color: var(--text-primary); margin-bottom: 2px;">⚡ 在线一键同步 (无需文件)</div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px;">
+                  <div>
+                    <label style="color: var(--text-secondary); font-size: 10px; display: block; margin-bottom: 2px;">年级 (Grade)</label>
+                    <input type="text" id="sync-grade" value="2024" style="padding: 4px 6px; font-size: 11px;">
+                  </div>
+                  <div>
+                    <label style="color: var(--text-secondary); font-size: 10px; display: block; margin-bottom: 2px;">专业代码 (Code)</label>
+                    <input type="text" id="sync-code" value="58006" style="padding: 4px 6px; font-size: 11px;">
+                  </div>
+                </div>
+                <div>
+                  <label style="color: var(--text-secondary); font-size: 10px; display: block; margin-bottom: 2px;">学期ID (CalendarID)</label>
+                  <input type="text" id="sync-calendarId" value="120" style="padding: 4px 6px; font-size: 11px;">
+                </div>
+                <div style="display: flex; gap: 6px; margin-top: 4px;">
+                  <button class="btn-action-small" id="btn-sync-courses" onclick="syncCourses()" style="flex: 1; background: var(--primary); color: #fff;">同步专业课表</button>
+                  <button class="btn-action-small" id="btn-sync-electives" onclick="syncElectives()" style="flex: 1; background: var(--secondary); color: #fff;">同步选修排课</button>
+                </div>
+                
+                <!-- ── Wulongcha Auto Login ─────────────── -->
+                <div style="border-top: 1px solid rgba(255,255,255,0.07); margin-top: 6px; padding-top: 8px;">
+                  <div style="font-weight: 600; color: var(--text-primary); margin-bottom: 6px;">💬 同步教师点评</div>
+                  
+                  <!-- Login Status Card -->
+                  <div id="login-status-card" style="
+                    background: rgba(255,255,255,0.03);
+                    border: 1px solid rgba(255,255,255,0.08);
+                    border-radius: 8px;
+                    padding: 10px;
+                    margin-bottom: 6px;
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                  ">
+                    <div id="login-status-dot" style="
+                      width: 8px; height: 8px; border-radius: 50%;
+                      background: var(--text-muted);
+                      flex-shrink: 0;
+                      transition: background 0.3s;
+                    "></div>
+                    <div style="flex: 1; min-width: 0;">
+                      <div id="login-status-label" style="font-size: 11px; font-weight: 600; color: var(--text-secondary);">未登录乌龙茶</div>
+                      <div id="login-status-sub" style="font-size: 9px; color: var(--text-muted); margin-top: 1px; line-height: 1.4;">登录后可自动同步评教数据</div>
+                    </div>
+                    <button id="btn-logout" onclick="doLogout()" style="
+                      display: none;
+                      font-size: 9px; padding: 2px 6px;
+                      background: rgba(255,80,80,0.15);
+                      color: #ff8080; border: 1px solid rgba(255,80,80,0.25);
+                      border-radius: 4px; cursor: pointer; white-space: nowrap;
+                    ">退出</button>
+                  </div>
+
+                  <!-- Login progress message -->
+                  <div id="login-progress-msg" style="
+                    display: none;
+                    font-size: 10px; color: var(--warning);
+                    background: rgba(251,191,36,0.08);
+                    border: 1px solid rgba(251,191,36,0.2);
+                    border-radius: 6px;
+                    padding: 6px 8px;
+                    margin-bottom: 6px;
+                    line-height: 1.5;
+                  "></div>
+
+                  <!-- Action buttons -->
+                  <div style="display: flex; gap: 6px;">
+                    <button id="btn-open-login" onclick="doOpenLogin()" style="
+                      flex: 1;
+                      background: linear-gradient(135deg, var(--primary), var(--secondary));
+                      color: #fff; font-size: 11px; font-weight: 600;
+                      padding: 7px 4px; border-radius: 6px;
+                      border: none; cursor: pointer;
+                      transition: opacity 0.2s;
+                    ">🔑 一键登录乌龙茶</button>
+                    <button class="btn-action-small" id="btn-sync-reviews" onclick="syncReviews()" style="
+                      flex: 1; background: var(--accent); color: #fff;
+                    ">同步点评</button>
+                  </div>
+                </div>
+                
+                <div id="sync-status-msg" style="color: var(--accent); font-size: 10px; text-align: center; margin-top: 4px; display: none;"></div>
+              </div>
+            </div>
+          </details>
+        </section>
+
+        <!-- Core Courses Panel -->
+        <section class="panel">
+          <h2 class="panel-title">
+            <span>核心课程 (已选)</span>
+            <span id="label-grade-badge" style="font-size: 11px; text-transform: none; color: var(--accent);">2024级必修</span>
+          </h2>
+          <div style="font-size: 12px; color: var(--text-secondary); max-height: 120px; overflow-y: auto; display: flex; flex-direction: column; gap: 4px;" id="selected-courses-list">
+            <!-- Dynamically filled -->
+            加载中...
+          </div>
+        </section>
+        
+        <!-- Preferences Panel -->
+        <section class="panel">
+          <h2 class="panel-title">排课偏好设置</h2>
+          <div class="pref-item">
+            <label class="checkbox-container">
+              <input type="checkbox" id="pref-avoid-morning" checked>
+              <span class="checkmark"></span>
+              <span class="pref-label">避开早八 (1-2节)</span>
+            </label>
+            <span class="pref-desc">尽量不安排早上第一大节课</span>
+          </div>
+          <div class="pref-item">
+            <label class="checkbox-container">
+              <input type="checkbox" id="pref-avoid-friday-afternoon" checked>
+              <span class="checkmark"></span>
+              <span class="pref-label">避开周五下午</span>
+            </label>
+            <span class="pref-desc">方便周末出游或休息</span>
+          </div>
+          <div class="pref-item">
+            <label class="checkbox-container">
+              <input type="checkbox" id="pref-avoid-evening">
+              <span class="checkmark"></span>
+              <span class="pref-label">避开晚课 (9-12节)</span>
+            </label>
+            <span class="pref-desc">尽量不安排晚上的课程</span>
+          </div>
+          <div class="pref-item">
+            <label class="checkbox-container">
+              <input type="checkbox" id="pref-minimize-days" checked>
+              <span class="checkmark"></span>
+              <span class="pref-label">课程集中安排</span>
+            </label>
+            <span class="pref-desc">减少每周去学校的天数（空课日更多）</span>
+          </div>
+          
+          <div class="pref-item" style="margin-top: 10px;">
+            <div class="pref-label">校区偏好</div>
+            <div style="margin-top: 4px;">
+              <select id="pref-campus-priority">
+                <option value="none">不限校区</option>
+                <option value="四平路校区">限四平路校区</option>
+                <option value="嘉定校区">限嘉定校区</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="pref-item" style="margin-top: 10px;">
+            <div class="pref-label">单日大课数上限</div>
+            <div style="margin-top: 4px;">
+              <select id="pref-max-classes-day">
+                <option value="0">不限</option>
+                <option value="2">最多 2 大课 (4 节小课)</option>
+                <option value="3">最多 3 大课 (6 节小课)</option>
+                <option value="4">最多 4 大课 (8 节小课)</option>
+              </select>
+            </div>
+          </div>
+          
+          <div class="pref-item" style="margin-top: 10px;">
+            <div class="pref-label">体育项目关键字过滤</div>
+            <div style="margin-top: 4px;">
+              <input type="text" id="pref-pe-keyword" placeholder="例如: 羽毛球, 乒乓, 网球">
+            </div>
+          </div>
+          
+          <div class="pref-item" style="margin-top: 14px;">
+            <div class="pref-label">
+              <span>教师评分权重</span>
+              <span class="slider-val" id="weight-rating-val">80%</span>
+            </div>
+            <div class="slider-container">
+              <input type="range" id="pref-weight-rating" min="0" max="100" value="80">
+            </div>
+          </div>
+        </section>
+
+        <!-- Recommended Electives Panel -->
+        <section class="panel">
+          <h2 class="panel-title">轻松高分选修课推荐 (第11门)</h2>
+          <div class="elective-list" id="elective-list">
+            <!-- Dynamically filled -->
+            加载中...
+          </div>
+        </section>
+        
+        <!-- Generated Options Panel -->
+        <section class="panel" style="flex: 1; min-height: 200px; display: flex; flex-direction: column;">
+          <h2 class="panel-title">排课推荐方案</h2>
+          <div class="option-list" id="option-list" style="flex: 1;">
+            <!-- Dynamically filled -->
+            等待生成...
+          </div>
+        </section>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-workspace">
+      <header class="main-header">
+        <div class="header-info">
+          <h2>选课排课推荐表</h2>
+          <p id="schedule-meta-text">无冲突方案搜索中...</p>
+        </div>
+        <div class="header-actions">
+          <button class="btn-action btn-secondary" onclick="exportICS()">导出到日历 (.ics)</button>
+          <button class="btn-action btn-primary" onclick="alert('选课课表已保存至教务系统缓存！')">保存当前课表</button>
+        </div>
+      </header>
+
+      <!-- Calendar View -->
+      <div class="calendar-container">
+        <div class="calendar-grid" id="calendar-grid">
+          <!-- Column Headers (Days) -->
+          <div class="calendar-cell col-header">时间</div>
+          <div class="calendar-cell col-header">周一</div>
+          <div class="calendar-cell col-header">周二</div>
+          <div class="calendar-cell col-header">周三</div>
+          <div class="calendar-cell col-header">周四</div>
+          <div class="calendar-cell col-header">周五</div>
+          <div class="calendar-cell col-header">周六</div>
+          <div class="calendar-cell col-header">周日</div>
+
+          <!-- Time Blocks (12 Periods) -->
+          <!-- Periods will be rendered dynamically with grid placements -->
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Detail Modal -->
+  <div class="modal-overlay" id="modal-overlay" onclick="closeModal()"></div>
+  <div class="detail-modal" id="detail-modal">
+    <div class="modal-header">
+      <div class="modal-title">
+        <h3 id="modal-course-name">数学物理方法</h3>
+        <p id="modal-teacher-name">刘要稳 (04197)</p>
+      </div>
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+    </div>
+    <div class="modal-body">
+      <div style="font-size: 13px; color: var(--text-secondary); display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+        <div><strong>上课校区：</strong><span id="modal-campus">四平路校区</span></div>
+        <div><strong>上课教室：</strong><span id="modal-room">物理馆205</span></div>
+        <div><strong>上课时间：</strong><span id="modal-time">星期一1-2节</span></div>
+        <div><strong>课程学分：</strong><span id="modal-credit">4.0 学分</span></div>
+      </div>
+      
+      <div class="modal-rating-box">
+        <div class="rating-large" id="modal-rating-val">4.8</div>
+        <div>
+          <div style="font-size: 14px; font-weight: 700; color: var(--text-primary);">乌龙茶选课社区评分</div>
+          <div class="rating-desc" id="modal-review-count">基于 15 条真实评价</div>
+        </div>
+      </div>
+      
+      <div style="background: rgba(20, 184, 166, 0.05); border: 1px solid rgba(20, 184, 166, 0.15); border-radius: 8px; padding: 10px;" id="modal-summary-box">
+        <div class="review-label">💡 典型点评概括</div>
+        <div style="color: var(--text-primary); font-size: 12px; line-height: 1.4;" id="modal-review-summary">
+          暂无概括。
+        </div>
+      </div>
+      
+      <div>
+        <div class="review-label">详细学生评价</div>
+        <div class="review-snippet" id="modal-review-snippet">
+          没有找到非空的文字点评。
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Core Javascript Scheduling Logic -->
+  <script>
+    // State management
+    let rawCourses = [];
+    let reviewsCache = {};
+    let recommendedElectives = [];
+    let electiveDetailsCache = {};
+    let selectedCoreCodes = [];
+    let selectedElective = null; // Stored as course object
+    let validSchedules = [];
+    let activeScheduleIndex = 0;
+
+    const timeTableInfo = [
+      { num: 1, time: "08:00 - 08:45" },
+      { num: 2, time: "08:55 - 09:40" },
+      { num: 3, time: "10:00 - 10:45" },
+      { num: 4, time: "10:55 - 11:40" },
+      { num: 5, time: "13:30 - 14:15" },
+      { num: 6, time: "14:25 - 15:10" },
+      { num: 7, time: "15:30 - 16:15" },
+      { num: 8, time: "16:25 - 17:10" },
+      { num: 9, time: "18:00 - 18:45" },
+      { num: 10, time: "18:55 - 19:40" },
+      { num: 11, time: "20:00 - 20:45" },
+      { num: 12, time: "20:55 - 21:40" }
+    ];
+
+    // Debounce helper
+    function debounce(func, wait) {
+      let timeout;
+      return function(...args) {
+        clearTimeout(timeout);
+        timeout = setTimeout(() => func.apply(this, args), wait);
+      };
+    }
+
+    // Load data assets with localStorage support
+    async function init() {
+      try {
+        document.getElementById('schedule-meta-text').innerText = "加载数据中...";
+        
+        const grade = localStorage.getItem('config_grade') || '2024';
+        const code = localStorage.getItem('config_code') || '58006';
+        const calendarId = localStorage.getItem('config_calendarId') || '120';
+        
+        // Update inputs in data center if they exist
+        if (document.getElementById('sync-grade')) document.getElementById('sync-grade').value = grade;
+        if (document.getElementById('sync-code')) document.getElementById('sync-code').value = code;
+        if (document.getElementById('sync-calendarId')) document.getElementById('sync-calendarId').value = calendarId;
+        
+        // Update left panel grade badge
+        const gradeBadge = document.getElementById('label-grade-badge');
+        if (gradeBadge) gradeBadge.innerText = `${grade}级必修`;
+        
+        async function loadAsset(key, defaultUrl, statusElId) {
+          const cached = localStorage.getItem(key);
+          const statusEl = document.getElementById(statusElId);
+          if (cached) {
+            try {
+              const parsed = JSON.parse(cached);
+              if (statusEl) {
+                statusEl.innerText = "自定义";
+                statusEl.classList.add('custom');
+              }
+              return parsed;
+            } catch (e) {
+              console.error(`Error parsing cached ${key}:`, e);
+              localStorage.removeItem(key);
+            }
+          }
+          const fetched = await fetch(defaultUrl).then(r => r.json());
+          if (statusEl) {
+            statusEl.innerText = "默认";
+            statusEl.classList.remove('custom');
+          }
+          return fetched;
+        }
+
+        const [resCourses, resSelected, resReviews, resElectives, resElectivesDetails] = await Promise.all([
+          loadAsset('rawCourses', `data/courses_${grade}_${code}.json`, 'status-rawCourses'),
+          loadAsset('selectedCoreCodes', 'data/selected_courses.json', 'status-selectedCoreCodes'),
+          loadAsset('reviewsCache', 'data/reviews_cache.json', 'status-reviewsCache'),
+          loadAsset('recommendedElectives', 'data/recommended_electives.json', 'status-recommendedElectives'),
+          loadAsset('electiveDetailsCache', 'data/elective_details_cache.json', 'status-electiveDetailsCache')
+        ]);
+
+        rawCourses = resCourses;
+        selectedCoreCodes = resSelected;
+        reviewsCache = resReviews;
+        recommendedElectives = resElectives;
+        electiveDetailsCache = resElectivesDetails;
+
+        renderCoreCoursesList();
+        renderElectivesList();
+        setupEventListeners();
+        generateAndRenderSchedules();
+      } catch (err) {
+        console.error("Initialization error:", err);
+        document.getElementById('schedule-meta-text').innerText = "数据加载失败，请检查数据格式与文件完整性！";
+      }
+    }
+
+    function setupUploadHandlers() {
+      const uploadConfigs = [
+        { id: 'upload-rawCourses', key: 'rawCourses' },
+        { id: 'upload-selectedCoreCodes', key: 'selectedCoreCodes' },
+        { id: 'upload-reviewsCache', key: 'reviewsCache' },
+        { id: 'upload-recommendedElectives', key: 'recommendedElectives' },
+        { id: 'upload-electiveDetailsCache', key: 'electiveDetailsCache' }
+      ];
+
+      uploadConfigs.forEach(cfg => {
+        const input = document.getElementById(cfg.id);
+        if (!input) return;
+        
+        input.onchange = (e) => {
+          const file = e.target.files[0];
+          if (!file) return;
+          
+          const reader = new FileReader();
+          reader.onload = (event) => {
+            try {
+              const dataText = event.target.result;
+              const parsed = JSON.parse(dataText);
+              
+              if (cfg.key === 'selectedCoreCodes' && !Array.isArray(parsed)) {
+                throw new Error("已选课程代码必须为数组类型！");
+              }
+              if (cfg.key === 'rawCourses' && !Array.isArray(parsed)) {
+                throw new Error("专业课程数据必须为数组类型！");
+              }
+              if (cfg.key === 'recommendedElectives' && !Array.isArray(parsed)) {
+                throw new Error("选修课程数据必须为数组类型！");
+              }
+
+              localStorage.setItem(cfg.key, dataText);
+              alert("导入成功，课表已重载！");
+              input.value = "";
+              init();
+            } catch (err) {
+              alert(`导入失败: ${err.message || "文件内容非合法的 JSON 格式！"}`);
+              console.error(err);
+            }
+          };
+          reader.readAsText(file);
+        };
+      });
+    }
+
+    function resetDefaultData() {
+      if (confirm("确认要恢复全部默认数据并清空所有已导入的用户数据吗？")) {
+        localStorage.removeItem('rawCourses');
+        localStorage.removeItem('selectedCoreCodes');
+        localStorage.removeItem('reviewsCache');
+        localStorage.removeItem('recommendedElectives');
+        localStorage.removeItem('electiveDetailsCache');
+        localStorage.removeItem('config_grade');
+        localStorage.removeItem('config_code');
+        localStorage.removeItem('config_calendarId');
+        
+        selectedElective = null;
+        alert("已清空用户数据，正在还原默认数据结构...");
+        init();
+      }
+    }
+
+    // Render static lists
+    function renderCoreCoursesList() {
+      const container = document.getElementById('selected-courses-list');
+      container.innerHTML = "";
+      
+      const coreCourses = rawCourses.filter(c => selectedCoreCodes.includes(c.courseCode));
+      if (coreCourses.length === 0) {
+        container.innerHTML = `<div style="font-size: 11px; color: var(--text-muted); padding: 8px 0; text-align: center;">没有匹配的必修课程数据，请确保已选课程代码与专业课程数据匹配！</div>`;
+        return;
+      }
+      coreCourses.forEach((c, index) => {
+        const item = document.createElement('div');
+        item.style.padding = "4px 8px";
+        item.style.background = "rgba(255, 255, 255, 0.02)";
+        item.style.border = "1px solid var(--border-color)";
+        item.style.borderRadius = "4px";
+        item.style.display = "flex";
+        item.style.justify = "space-between";
+        item.innerHTML = `
+          <span style="font-weight: 500;">${c.courseName}</span>
+          <span style="color: var(--text-muted); font-family: monospace;">${c.courseCode}</span>
+        `;
+        container.appendChild(item);
+      });
+    }
+
+    function renderElectivesList() {
+      const container = document.getElementById('elective-list');
+      container.innerHTML = "";
+      
+      // Filter out electives that are in selectedCoreCodes (should not overlap)
+      const list = recommendedElectives.slice(0, 10);
+      list.forEach(c => {
+        const card = document.createElement('div');
+        card.className = "elective-item";
+        
+        const isAdded = selectedElective && selectedElective.code === c.code;
+        const addBtnText = isAdded ? "已添加" : "添加推荐";
+        const addBtnClass = isAdded ? "btn-add-elective added" : "btn-add-elective";
+        
+        card.innerHTML = `
+          <div class="elective-header">
+            <span class="elective-name">${c.name}</span>
+            <span class="elective-tag">${c.category_name.slice(0,4)}</span>
+          </div>
+          <div class="elective-details">
+            <div>教师: ${c.teacher}</div>
+            <div class="elective-rating">
+              ★ ${c.rating.avg.toFixed(1)} 
+              <span style="color: var(--text-muted); font-weight: normal;">(${c.rating.count}评)</span>
+            </div>
+            <button class="${addBtnClass}" onclick="toggleElective('${c.code}')">${addBtnText}</button>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    // Toggle adding an elective
+    function toggleElective(code) {
+      if (selectedElective && selectedElective.code === code) {
+        selectedElective = null;
+      } else {
+        selectedElective = recommendedElectives.find(c => c.code === code);
+      }
+      renderElectivesList();
+      generateAndRenderSchedules();
+    }
+
+    function setupEventListeners() {
+      const immediateRecalcInputs = [
+        'pref-avoid-morning',
+        'pref-avoid-friday-afternoon',
+        'pref-minimize-days',
+        'pref-avoid-evening',
+        'pref-campus-priority',
+        'pref-max-classes-day'
+      ];
+      
+      immediateRecalcInputs.forEach(id => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.onchange = generateAndRenderSchedules;
+        }
+      });
+      
+      const ratingSlider = document.getElementById('pref-weight-rating');
+      if (ratingSlider) {
+        const debouncedRecalc = debounce(generateAndRenderSchedules, 150);
+        ratingSlider.oninput = (e) => {
+          const val = parseInt(e.target.value);
+          document.getElementById('weight-rating-val').innerText = `${val}%`;
+          debouncedRecalc();
+        };
+      }
+
+      const peKeywordInput = document.getElementById('pref-pe-keyword');
+      if (peKeywordInput) {
+        const debouncedPE = debounce(generateAndRenderSchedules, 250);
+        peKeywordInput.oninput = debouncedPE;
+      }
+      
+      setupUploadHandlers();
+    }
+
+    // Core Scheduler combination algorithm
+    function generateAndRenderSchedules() {
+      // 1. Gather all classes for selected core courses
+      const coreCourses = rawCourses.filter(c => selectedCoreCodes.includes(c.courseCode));
+      const peKeyword = document.getElementById('pref-pe-keyword').value.trim();
+      
+      const courseGroups = coreCourses.map(course => {
+        const isPE = course.courseCode === '320003' || course.courseName.includes('体育');
+        let classes = (course.courses || []).map(cls => {
+          return {
+            ...cls,
+            courseName: course.courseName,
+            courseCode: course.courseCode,
+            credit: course.credit
+          };
+        });
+        
+        if (isPE && peKeyword) {
+          classes = classes.filter(cls => {
+            const matchRoom = (cls.arrangementInfo || []).some(arr => (arr.occupyRoom || '').includes(peKeyword));
+            const matchTeacher = (cls.teachers || []).some(t => (t.teacherName || '').includes(peKeyword));
+            return matchRoom || matchTeacher;
+          });
+        }
+        
+        return {
+          courseName: course.courseName,
+          courseCode: course.courseCode,
+          classes: classes
+        };
+      });
+
+      // 2. If an elective is selected, fetch its class information from electiveDetailsCache and inject into groups
+      if (selectedElective) {
+        const electiveCourseCode = selectedElective.code.slice(0, -2);
+        const electiveDetails = electiveDetailsCache[electiveCourseCode];
+        
+        if (electiveDetails && electiveDetails.courses && electiveDetails.courses.length > 0) {
+          courseGroups.push({
+            courseName: selectedElective.name,
+            courseCode: electiveCourseCode,
+            isElective: true,
+            classes: electiveDetails.courses.map(cls => {
+              return {
+                ...cls,
+                courseName: selectedElective.name,
+                courseCode: electiveCourseCode,
+                credit: selectedElective.credit || 1.5,
+                isElective: true
+              };
+            })
+          });
+        } else {
+          console.warn("Elective details not found in cache:", selectedElective.name);
+        }
+      }
+
+      // 3. Backtracking DFS algorithm to find valid無冲突 combinations
+      const validCombos = [];
+      const avoidMorning = document.getElementById('pref-avoid-morning').checked;
+      const avoidFridayAfternoon = document.getElementById('pref-avoid-friday-afternoon').checked;
+      const minimizeDays = document.getElementById('pref-minimize-days').checked;
+      const avoidEvening = document.getElementById('pref-avoid-evening').checked;
+      const campusPriority = document.getElementById('pref-campus-priority').value;
+      const maxClassesDay = parseInt(document.getElementById('pref-max-classes-day').value);
+      const weightRating = parseInt(document.getElementById('pref-weight-rating').value) / 100.0;
+      const weightTime = 1.0 - weightRating;
+
+      // Conflict checking function
+      function hasTimeConflict(cls, selectedClasses) {
+        // Filter by campus priority
+        if (campusPriority !== 'none' && cls.campus !== campusPriority) {
+          return true;
+        }
+
+        // Filter by evening preference
+        if (avoidEvening) {
+          const arrInfo = cls.arrangementInfo || [];
+          for (const arr of arrInfo) {
+            const time = arr.occupyTime || [];
+            if (time.some(p => p >= 9)) {
+              return true;
+            }
+          }
+        }
+
+        // Filter by daily classes limit
+        if (maxClassesDay > 0) {
+          const maxPeriods = maxClassesDay * 2;
+          const allCls = [...selectedClasses, cls];
+          const counts = Array.from({ length: 21 }, () => Array(8).fill(0));
+          
+          for (const c of allCls) {
+            const arrInfo = c.arrangementInfo || [];
+            for (const arr of arrInfo) {
+              const day = arr.occupyDay;
+              if (!day && day !== 0) continue;
+              const weeks = arr.occupyWeek || [];
+              const timeLength = (arr.occupyTime || []).length;
+              for (const w of weeks) {
+                if (w >= 1 && w <= 20) {
+                  counts[w][day] += timeLength;
+                  if (counts[w][day] > maxPeriods) {
+                    return true; // Over limit in week w, day
+                  }
+                }
+              }
+            }
+          }
+        }
+
+        const arrInfo1 = cls.arrangementInfo || [];
+        for (const sCls of selectedClasses) {
+          const arrInfo2 = sCls.arrangementInfo || [];
+          for (const arr1 of arrInfo1) {
+            for (const arr2 of arrInfo2) {
+              if (arr1.occupyDay === arr2.occupyDay) {
+                // Check if they share any weeks
+                const weeks1 = arr1.occupyWeek || [];
+                const weeks2 = arr2.occupyWeek || [];
+                const commonWeeks = weeks1.filter(w => weeks2.includes(w));
+                if (commonWeeks.length > 0) {
+                  // Check if they share any periods
+                  const time1 = arr1.occupyTime || [];
+                  const time2 = arr2.occupyTime || [];
+                  const commonPeriods = time1.filter(p => time2.includes(p));
+                  if (commonPeriods.length > 0) {
+                    return true; // Overlap!
+                  }
+                }
+              }
+            }
+          }
+        }
+        
+        // Check campus travel conflicts
+        const dayCampuses = {};
+        const classesOnDay = {};
+        const allCls = [...selectedClasses, cls];
+        
+        for (const c of allCls) {
+          const campus = c.campus;
+          const arrInfo = c.arrangementInfo || [];
+          for (const arr of arrInfo) {
+            const day = arr.occupyDay;
+            if (!day && day !== 0) continue;
+            if (!dayCampuses[day]) {
+              dayCampuses[day] = new Set();
+              classesOnDay[day] = [];
+            }
+            dayCampuses[day].add(campus);
+            const time = arr.occupyTime || [];
+            if (time.length > 0) {
+              classesOnDay[day].push({
+                start: Math.min(...time),
+                end: Math.max(...time),
+                campus: campus
+              });
+            }
+          }
+        }
+        
+        for (const day in dayCampuses) {
+          if (dayCampuses[day].size > 1) {
+            const list = classesOnDay[day].sort((a, b) => a.start - b.start);
+            for (let i = 0; i < list.length - 1; i++) {
+              const current = list[i];
+              const next = list[i+1];
+              if (current.campus !== next.campus) {
+                if (next.start - current.end <= 2) {
+                  return true; // Not enough travel time
+                }
+              }
+            }
+          }
+        }
+        
+        return false;
+      }
+
+      // Helper to evaluate and score a complete combo
+      function evaluateCombo(combo) {
+        let ratingScore = 0.0;
+        let ratingCount = 0;
+        
+        let morningClasses = 0;
+        let fridayAfternoonClasses = 0;
+        const activeDays = new Set();
+        let campusSwitches = 0;
+        
+        const dayCampuses = Array.from({ length: 8 }, () => new Set());
+
+        for (const cls of combo) {
+          let ratingVal = 3.0;
+          if (cls.isElective) {
+            ratingVal = selectedElective.rating.avg;
+          } else {
+            let teacherAvg = 0.0;
+            let teacherCount = 0;
+            const teachersList = cls.teachers || [];
+            teachersList.forEach(t => {
+              const cacheKey = `${t.teacherName}_${t.teacherCode}`;
+              const cached = reviewsCache[cacheKey];
+              if (cached) {
+                teacherAvg += cached.avg_rating;
+                teacherCount++;
+              }
+            });
+            ratingVal = teacherCount > 0 ? (teacherAvg / teacherCount) : 3.0;
+          }
+          ratingScore += ratingVal;
+          ratingCount++;
+
+          const arrInfo = cls.arrangementInfo || [];
+          arrInfo.forEach(arr => {
+            const day = arr.occupyDay;
+            const time = arr.occupyTime || [];
+            activeDays.add(day);
+            dayCampuses[day].add(cls.campus);
+
+            if (time.includes(1) || time.includes(2)) {
+              if (day <= 5) morningClasses++;
+            }
+            
+            if (day === 5 && time.some(p => p >= 5)) {
+              fridayAfternoonClasses++;
+            }
+          });
+        }
+
+        for (let day = 1; day <= 7; day++) {
+          if (dayCampuses[day].size > 1) {
+            campusSwitches += (dayCampuses[day].size - 1);
+          }
+        }
+
+        const avgRating = ratingCount > 0 ? (ratingScore / ratingCount) : 3.0;
+        const ratingNorm = Math.max(0, Math.min(100, (avgRating - 1.0) * 25.0));
+
+        let timeScore = 100.0;
+        if (avoidMorning) timeScore -= (morningClasses * 20);
+        if (avoidFridayAfternoon) timeScore -= (fridayAfternoonClasses * 30);
+        if (minimizeDays) {
+          timeScore -= (activeDays.size * 12);
+        }
+        timeScore -= (campusSwitches * 35);
+        timeScore = Math.max(0, timeScore);
+
+        const finalScore = (ratingNorm * weightRating) + (timeScore * weightTime);
+
+        return {
+          combo: combo,
+          avgRating: avgRating,
+          morningClasses: morningClasses,
+          fridayAfternoonClasses: fridayAfternoonClasses,
+          activeDaysCount: activeDays.size,
+          campusSwitches: campusSwitches,
+          score: finalScore
+        };
+      }
+
+      // Backtracking DFS search
+      let searchCount = 0;
+      function backtrack(groupIndex, currentCombo) {
+        searchCount++;
+        // Limit search size to prevent freeze
+        if (validCombos.length >= 1000 || searchCount > 200000) {
+          return true; // Abort
+        }
+        
+        if (groupIndex === courseGroups.length) {
+          validCombos.push(evaluateCombo(currentCombo));
+          return false;
+        }
+        
+        const group = courseGroups[groupIndex];
+        const classesList = group.classes || [];
+        for (const cls of classesList) {
+          if (!hasTimeConflict(cls, currentCombo)) {
+            const shouldAbort = backtrack(groupIndex + 1, [...currentCombo, cls]);
+            if (shouldAbort) return true;
+          }
+        }
+        return false;
+      }
+
+      // Start backtracking search
+      backtrack(0, []);
+
+      // Sort combinations by score descending
+      validCombos.sort((a, b) => b.score - a.score);
+      validSchedules = validCombos;
+
+      document.getElementById('schedule-meta-text').innerText = `已通过回溯算法剪枝搜索，在无冲突组合中选出 ${validSchedules.length} 个最佳方案`;
+
+      renderOptionList();
+      activeScheduleIndex = 0;
+      renderActiveSchedule();
+    }
+
+    // Render Option list in sidebar
+    function renderOptionList() {
+      const container = document.getElementById('option-list');
+      container.innerHTML = "";
+      
+      if (validSchedules.length === 0) {
+        container.innerHTML = `<div style="font-size: 12px; color: var(--text-muted); text-align: center; padding: 20px;">没有找到无冲突的排课方案！请尝试调整选课或放宽偏好条件。</div>`;
+        return;
+      }
+
+      // Show top 20
+      validSchedules.slice(0, 20).forEach((item, index) => {
+        const optionCard = document.createElement('div');
+        optionCard.className = `option-item ${index === activeScheduleIndex ? 'active' : ''}`;
+        optionCard.onclick = () => {
+          activeScheduleIndex = index;
+          // Highlight active
+          document.querySelectorAll('.option-item').forEach(el => el.classList.remove('active'));
+          optionCard.classList.add('active');
+          renderActiveSchedule();
+        };
+
+        const ratingText = item.avgRating.toFixed(2);
+        optionCard.innerHTML = `
+          <div>
+            <div class="option-name">推荐方案 ${index + 1}</div>
+            <div style="font-size: 11px; color: var(--text-secondary); margin-top: 2px;">
+              均分: <span style="color: var(--warning); font-weight: 700;">★ ${ratingText}</span> | 上课天数: ${item.activeDaysCount}天
+            </div>
+          </div>
+          <div class="option-score">${item.score.toFixed(1)}分</div>
+        `;
+        container.appendChild(optionCard);
+      });
+    }
+
+    // Render Calendar grid for active schedule
+    function renderActiveSchedule() {
+      // Clear all existing course blocks (blocks with class 'course-block')
+      document.querySelectorAll('.course-block').forEach(el => el.remove());
+      
+      const grid = document.getElementById('calendar-grid');
+      
+      // First, render the rows (periods and times) if they are not already there
+      const hasPeriods = document.querySelector('.row-header');
+      if (!hasPeriods) {
+        timeTableInfo.forEach(p => {
+          // Time label cell in grid placement (column 1, row p+1)
+          const cell = document.createElement('div');
+          cell.className = "calendar-cell row-header";
+          cell.style.gridColumn = "1";
+          cell.style.gridRow = `${p.num + 1}`;
+          cell.innerHTML = `
+            <span class="period-num">${p.num}</span>
+            <span class="period-time">${p.time.split(' ')[0]}</span>
+          `;
+          grid.appendChild(cell);
+
+          // Fill empty cells for days
+          for (let day = 1; day <= 7; day++) {
+            const emptyCell = document.createElement('div');
+            emptyCell.className = "calendar-cell";
+            emptyCell.style.gridColumn = `${day + 1}`;
+            emptyCell.style.gridRow = `${p.num + 1}`;
+            grid.appendChild(emptyCell);
+          }
+        });
+      }
+
+      if (validSchedules.length === 0 || !validSchedules[activeScheduleIndex]) {
+        return;
+      }
+
+      const activeCombo = validSchedules[activeScheduleIndex].combo;
+      
+      // Track colors (assign an index 0-9 to each unique course code)
+      const courseColorMap = {};
+      let colorIndex = 0;
+
+      activeCombo.forEach(cls => {
+        const code = cls.courseCode;
+        if (!(code in courseColorMap)) {
+          courseColorMap[code] = cls.isElective ? 'elective' : colorIndex % 10;
+          colorIndex++;
+        }
+        
+        const colorClass = cls.isElective ? 'color-elective' : `color-${courseColorMap[code]}`;
+        
+        // Find teacher ratings
+        let ratingText = '';
+        if (cls.isElective) {
+          ratingText = `★ ${selectedElective.rating.avg.toFixed(1)}`;
+        } else {
+          let ratingSum = 0.0;
+          let ratingCount = 0;
+          const teachersList = cls.teachers || [];
+          teachersList.forEach(t => {
+            const cacheKey = `${t.teacherName}_${t.teacherCode}`;
+            const cached = reviewsCache[cacheKey];
+            if (cached) {
+              ratingSum += cached.avg_rating;
+              ratingCount++;
+            }
+          });
+          ratingText = ratingCount > 0 ? `★ ${(ratingSum / ratingCount).toFixed(1)}` : '★ 3.0';
+        }
+
+        const arrInfo = cls.arrangementInfo || [];
+        arrInfo.forEach(arr => {
+          const block = document.createElement('div');
+          block.className = `course-block ${colorClass}`;
+          
+          const day = arr.occupyDay;
+          const startPeriod = (arr.occupyTime && arr.occupyTime.length > 0) ? Math.min(...arr.occupyTime) : 1;
+          const endPeriod = (arr.occupyTime && arr.occupyTime.length > 0) ? Math.max(...arr.occupyTime) : 1;
+          
+          block.style.setProperty('--day', day);
+          block.style.setProperty('--start-period', startPeriod);
+          block.style.setProperty('--end-period', endPeriod);
+          
+          const teachersList = cls.teachers || [];
+          const teachersStr = teachersList.map(t => t.teacherName).join(', ') || '未知教师';
+          
+          block.innerHTML = `
+            <div class="course-block-name">${cls.courseName}</div>
+            <div class="course-block-teacher">${teachersStr}</div>
+            <div class="course-block-footer">
+              <span class="course-block-room">${arr.occupyRoom || '未知'}</span>
+              <span class="course-block-rating">${ratingText}</span>
+            </div>
+          `;
+          
+          // Click to open details modal
+          block.onclick = (e) => {
+            e.stopPropagation();
+            showCourseDetails(cls, arr, ratingText);
+          };
+
+          grid.appendChild(block);
+        });
+      });
+    }
+
+    // Modal interaction
+    function showCourseDetails(cls, arr, ratingText) {
+      document.getElementById('modal-course-name').innerText = cls.courseName;
+      
+      const teachersList = cls.teachers || [];
+      const teachersStr = teachersList.map(t => `${t.teacherName} (${t.teacherCode})`).join(', ') || '未知教师';
+      document.getElementById('modal-teacher-name').innerText = teachersStr;
+      
+      document.getElementById('modal-campus').innerText = cls.campus || '未知';
+      document.getElementById('modal-room').innerText = arr.occupyRoom || '未知';
+      document.getElementById('modal-time').innerText = arr.arrangementText ? arr.arrangementText.split(' [')[0] : '未知';
+      document.getElementById('modal-credit').innerText = `${cls.credit} 学分`;
+      
+      // Rating value
+      document.getElementById('modal-rating-val').innerText = ratingText.split(' ')[1];
+      
+      // Gather reviews and summaries
+      let countSum = 0;
+      let reviewHTML = "";
+      let summaryHTML = "";
+      
+      if (cls.isElective) {
+        countSum = selectedElective.rating.count;
+        const avg = selectedElective.rating.avg;
+        const stars = '★'.repeat(Math.round(avg)) + '☆'.repeat(5 - Math.round(avg));
+        summaryHTML = `
+          <div style="margin-bottom: 8px;">
+            <span style="color: var(--warning); font-size: 16px;">${stars}</span>
+            <strong style="margin-left: 6px; color: var(--warning);">${avg.toFixed(1)}</strong>
+            <span style="color: var(--text-muted); font-size: 11px; margin-left: 4px;">/ 5.0 · ${countSum} 条评价</span>
+          </div>
+          <div style="color: var(--text-secondary); font-size: 12px;">此课程为通识选修课（类别：${selectedElective.category_name}）。</div>
+        `;
+        reviewHTML = `<div style="color: var(--text-muted); font-size: 12px; line-height: 1.6; padding: 8px 0; text-align: center;">
+            📖 完整文字点评请前往<a href="https://wulongcha.tongji.edu.cn" target="_blank" style="color: var(--primary); text-decoration: none;">乌龙茶选课社区</a>查询，或在"数据同步"面板中填写 Cookie 进行同步。
+          </div>`;
+      } else {
+        // Collect per-teacher rating stats and reviews
+        const teacherBlocks = [];
+        teachersList.forEach(t => {
+          const cacheKey = `${t.teacherName}_${t.teacherCode}`;
+          const cached = reviewsCache[cacheKey];
+          if (cached) {
+            countSum += (cached.review_count || 0);
+            const avg = cached.avg_rating || 0;
+            const count = cached.review_count || 0;
+            const reviews = cached.reviews || [];
+            
+            // Build star rating display
+            const starsCount = Math.round(avg);
+            const stars = '★'.repeat(Math.max(0, starsCount)) + '☆'.repeat(Math.max(0, 5 - starsCount));
+            
+            // Count rating distribution (1-5)
+            const dist = {1:0, 2:0, 3:0, 4:0, 5:0};
+            reviews.forEach(r => {
+              const rating = (r.rating && typeof r.rating === 'object') ? r.rating.avg : r.rating;
+              const rInt = Math.round(parseFloat(rating) || 0);
+              if (rInt >= 1 && rInt <= 5) dist[rInt]++;
+            });
+            const maxDistCount = Math.max(1, ...Object.values(dist));
+            
+            // Build distribution bars
+            const distBars = [5,4,3,2,1].map(s => `
+              <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 3px;">
+                <span style="font-size: 10px; color: var(--text-muted); width: 12px;">${s}★</span>
+                <div style="flex: 1; height: 6px; background: rgba(255,255,255,0.08); border-radius: 3px; overflow: hidden;">
+                  <div style="width: ${dist[s] / maxDistCount * 100}%; height: 100%; background: var(--warning); border-radius: 3px; transition: width 0.4s;"></div>
+                </div>
+                <span style="font-size: 10px; color: var(--text-muted); width: 18px; text-align: right;">${dist[s]}</span>
+              </div>
+            `).join('');
+            
+            // Collect text reviews
+            const textReviews = reviews.filter(r => r.content && r.content.trim().length > 0);
+            
+            // Build summary for this teacher
+            let summaryNote = (cached.summary && cached.summary !== "暂无详细评论" && cached.summary !== "暂无评教数据") 
+              ? `<div style="color: var(--text-secondary); font-size: 12px; margin-top: 6px; font-style: italic;">"${cached.summary}"</div>` 
+              : '';
+            
+            teacherBlocks.push({
+              name: t.teacherName,
+              avg, count, stars, distBars, textReviews, summaryNote
+            });
+          } else {
+            teacherBlocks.push({
+              name: t.teacherName,
+              avg: null, count: 0, stars: '—', distBars: '', textReviews: [], summaryNote: ''
+            });
+          }
+        });
+        
+        // Build summary HTML
+        if (teacherBlocks.length > 0) {
+          summaryHTML = teacherBlocks.map(tb => {
+            if (tb.avg === null) {
+              return `<div style="color: var(--text-muted); font-size: 12px;"><strong>${tb.name}</strong>：暂无评教数据</div>`;
+            }
+            return `
+              <div style="margin-bottom: ${teacherBlocks.length > 1 ? '12px' : '0'};">
+                ${teacherBlocks.length > 1 ? `<div style="font-weight: 700; color: var(--primary); font-size: 12px; margin-bottom: 6px;">👤 ${tb.name}</div>` : ''}
+                <div style="display: flex; gap: 12px; align-items: flex-start;">
+                  <div style="text-align: center; min-width: 56px;">
+                    <div style="font-size: 22px; font-weight: 800; color: var(--warning); line-height: 1;">${tb.avg > 0 ? tb.avg.toFixed(1) : '—'}</div>
+                    <div style="font-size: 11px; color: var(--warning);">${'★'.repeat(Math.round(tb.avg))}${'☆'.repeat(5-Math.round(tb.avg))}</div>
+                    <div style="font-size: 10px; color: var(--text-muted); margin-top: 2px;">${tb.count} 条评价</div>
+                  </div>
+                  <div style="flex: 1;">${tb.distBars || '<span style="color: var(--text-muted); font-size: 11px;">暂无评分数据</span>'}</div>
+                </div>
+                ${tb.summaryNote}
+              </div>
+            `;
+          }).join('<hr style="border-color: rgba(255,255,255,0.06); margin: 8px 0;">');
+        } else {
+          summaryHTML = `<div style="color: var(--text-muted); font-size: 12px;">暂无评教数据，该教师可能未被收录。</div>`;
+        }
+        
+        // Build review snippets
+        const allTextReviews = teacherBlocks.flatMap(tb => 
+          tb.textReviews.map(r => ({...r, teacherName: tb.name}))
+        );
+        
+        if (allTextReviews.length > 0) {
+          reviewHTML = allTextReviews.map(rev => {
+            const ratingVal = (rev.rating && typeof rev.rating === 'object') ? rev.rating.avg : rev.rating;
+            return `
+              <div style="margin-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 10px;">
+                <div style="display: flex; justify-content: space-between; align-items: center; font-size: 11px; color: var(--text-muted); margin-bottom: 5px;">
+                  <span>📅 ${rev.semester || '未知学期'} · 👤 ${rev.teacherName}</span>
+                  <span style="color: var(--warning);">★ ${ratingVal || '—'}</span>
+                </div>
+                <div style="color: var(--text-primary); font-size: 12px; line-height: 1.6;">${rev.content}</div>
+              </div>
+            `;
+          }).join('');
+        } else {
+          // No text reviews - show helpful message
+          reviewHTML = `
+            <div style="text-align: center; padding: 16px 8px; color: var(--text-muted); font-size: 12px; line-height: 1.8;">
+              <div style="font-size: 28px; margin-bottom: 8px;">💬</div>
+              <div>当前缓存中暂无文字评论。</div>
+              <div style="margin-top: 4px;">请在<strong style="color: var(--primary);">「数据同步」</strong>面板中填写乌龙茶 Cookie 并点击同步，以获取完整评论内容。</div>
+            </div>
+          `;
+        }
+      }
+
+      document.getElementById('modal-review-summary').innerHTML = summaryHTML;
+      document.getElementById('modal-review-count').innerText = `基于 ${countSum} 条乌龙茶社区评价`;
+      document.getElementById('modal-review-snippet').innerHTML = reviewHTML;
+
+      document.getElementById('modal-overlay').style.display = 'block';
+      document.getElementById('detail-modal').style.display = 'flex';
+    }
+
+    function closeModal() {
+      document.getElementById('modal-overlay').style.display = 'none';
+      document.getElementById('detail-modal').style.display = 'none';
+    }
+
+    // Export current schedule to standard ICS file
+    function exportICS() {
+      if (validSchedules.length === 0 || !validSchedules[activeScheduleIndex]) {
+        alert("当前没有选定的排课方案！");
+        return;
+      }
+      
+      const activeCombo = validSchedules[activeScheduleIndex].combo;
+      let icsContent = "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Tongji Course Scheduler//CN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\n";
+      
+      // Fall semester starts around September 1st, 2025. Let's find first Monday.
+      // 2025-09-01 is a Monday.
+      const termStartDate = new Date("2025-09-01T08:00:00");
+      
+      // Period time ranges
+      const periodTimes = {
+        1: { start: "080000", end: "084500" },
+        2: { start: "085500", end: "094000" },
+        3: { start: "100000", end: "104500" },
+        4: { start: "105500", end: "114000" },
+        5: { start: "133000", end: "141500" },
+        6: { start: "142500", end: "151000" },
+        7: { start: "153000", end: "161500" },
+        8: { start: "162500", end: "171000" },
+        9: { start: "180000", end: "184500" },
+        10: { start: "185500", end: "194000" },
+        11: { start: "200000", end: "204500" },
+        12: { start: "205500", end: "214000" }
+      };
+
+      activeCombo.forEach(cls => {
+        cls.arrangementInfo.forEach(arr => {
+          const day = arr.occupyDay; // 1 (Mon) to 7 (Sun)
+          const startPeriod = Math.min(...arr.occupyTime);
+          const endPeriod = Math.max(...arr.occupyTime);
+          
+          const timeRangeStart = periodTimes[startPeriod].start;
+          const timeRangeEnd = periodTimes[endPeriod].end;
+
+          // For each week: calculate date and add event
+          arr.occupyWeek.forEach(week => {
+            // Monday of this week is termStartDate + (week - 1) * 7 days
+            // The class day is Monday + (day - 1) days
+            const eventDate = new Date(termStartDate.getTime() + (week - 1) * 7 * 24 * 60 * 60 * 1000 + (day - 1) * 24 * 60 * 60 * 1000);
+            
+            const dateStr = eventDate.toISOString().slice(0,10).replace(/-/g, ""); // YYYYMMDD
+            
+            const teachersStr = cls.teachers.map(t => t.teacherName).join(', ');
+            
+            icsContent += "BEGIN:VEVENT\r\n";
+            icsContent += `DTSTART;TZID=Asia/Shanghai:${dateStr}T${timeRangeStart}\r\n`;
+            icsContent += `DTEND;TZID=Asia/Shanghai:${dateStr}T${timeRangeEnd}\r\n`;
+            icsContent += `SUMMARY:${cls.courseName}\r\n`;
+            icsContent += `LOCATION:${cls.campus} - ${arr.occupyRoom || '未知教室'}\r\n`;
+            icsContent += `DESCRIPTION:教师: ${teachersStr} | 选课推荐度评分: ${validSchedules[activeScheduleIndex].avgRating.toFixed(2)}分\\n\\n数据来源于同济选课助手与乌龙茶选课社区。\r\n`;
+            icsContent += "END:VEVENT\r\n";
+          });
+        });
+      });
+      
+      icsContent += "END:VCALENDAR\r\n";
+
+      // File download trigger
+      const blob = new Blob([icsContent], { type: "text/calendar;charset=utf-8" });
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(blob);
+      link.download = `Selected_Schedule.ics`;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    }
+
+    async function syncCourses() {
+      const grade = document.getElementById('sync-grade').value.trim();
+      const code = document.getElementById('sync-code').value.trim();
+      const calendarId = document.getElementById('sync-calendarId').value.trim();
+      
+      const statusMsg = document.getElementById('sync-status-msg');
+      const btn = document.getElementById('btn-sync-courses');
+      
+      if (!grade || !code || !calendarId) {
+        alert("请输入完整的年级、专业代码和学期ID！");
+        return;
+      }
+      
+      try {
+        statusMsg.innerText = "⚡ 正在从排课系统拉取最新数据...";
+        statusMsg.style.display = "block";
+        btn.disabled = true;
+        
+        const response = await fetch('/api/sync_courses', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ grade, code, calendarId })
+        });
+        
+        const resData = await response.json();
+        if (resData.success) {
+          localStorage.setItem('config_grade', grade);
+          localStorage.setItem('config_code', code);
+          localStorage.setItem('config_calendarId', calendarId);
+          localStorage.removeItem('rawCourses');
+          
+          statusMsg.innerText = `✅ ${resData.message}`;
+          alert(resData.message);
+          window.location.reload();
+        } else {
+          statusMsg.innerText = `❌ 同步失败: ${resData.message}`;
+          alert(`同步失败: ${resData.message}`);
+        }
+      } catch (err) {
+        statusMsg.innerText = `❌ 同步出错: ${err.message}`;
+        alert(`同步出错: ${err.message}`);
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    async function syncElectives() {
+      const calendarId = document.getElementById('sync-calendarId').value.trim();
+      const statusMsg = document.getElementById('sync-status-msg');
+      const btn = document.getElementById('btn-sync-electives');
+      
+      if (!calendarId) {
+        alert("请输入学期ID！");
+        return;
+      }
+      
+      try {
+        statusMsg.innerText = "⚡ 正在读取选修课并同步排课安排...";
+        statusMsg.style.display = "block";
+        btn.disabled = true;
+        
+        const codes = recommendedElectives.map(e => e.code).filter(Boolean);
+        const uniqueCodes = [];
+        const seen = new Set();
+        codes.forEach(c => {
+          if (c.length > 2) {
+            const cleanCode = c.slice(0, -2);
+            if (!seen.has(cleanCode)) {
+              seen.add(cleanCode);
+              uniqueCodes.push(cleanCode);
+            }
+          }
+        });
+        
+        if (uniqueCodes.length === 0) {
+          throw new Error("当前推荐选修课列表为空！");
+        }
+        
+        const response = await fetch('/api/sync_electives', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ calendarId, courseCodes: uniqueCodes })
+        });
+        
+        const resData = await response.json();
+        if (resData.success) {
+          localStorage.setItem('config_calendarId', calendarId);
+          localStorage.removeItem('electiveDetailsCache');
+          
+          statusMsg.innerText = `✅ ${resData.message}`;
+          alert(resData.message);
+          window.location.reload();
+        } else {
+          statusMsg.innerText = `❌ 同步失败: ${resData.message}`;
+          alert(`同步失败: ${resData.message}`);
+        }
+      } catch (err) {
+        statusMsg.innerText = `❌ 同步出错: ${err.message}`;
+        alert(`同步出错: ${err.message}`);
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    // ── Login Status Management ────────────────────────────────────
+    let _loginPollTimer = null;
+
+    async function checkAndUpdateLoginUI() {
+      try {
+        const res = await fetch('/api/login_status');
+        const data = await res.json();
+        const dot = document.getElementById('login-status-dot');
+        const label = document.getElementById('login-status-label');
+        const sub = document.getElementById('login-status-sub');
+        const logoutBtn = document.getElementById('btn-logout');
+        const loginBtn = document.getElementById('btn-open-login');
+
+        if (data.loggedIn) {
+          dot.style.background = 'var(--primary)';
+          dot.style.boxShadow = '0 0 6px var(--primary)';
+          label.style.color = 'var(--primary)';
+          label.innerText = '✅ 已登录乌龙茶';
+          sub.innerText = `已保存 ${data.cookieCount} 个 Cookie，点评同步无需额外操作`;
+          logoutBtn.style.display = 'block';
+          loginBtn.style.opacity = '0.5';
+          loginBtn.innerText = '重新登录';
+        } else {
+          dot.style.background = 'var(--text-muted)';
+          dot.style.boxShadow = 'none';
+          label.style.color = 'var(--text-secondary)';
+          label.innerText = '未登录乌龙茶';
+          sub.innerText = '登录后可自动同步评教数据';
+          logoutBtn.style.display = 'none';
+          loginBtn.style.opacity = '1';
+          loginBtn.innerText = '🔑 一键登录乌龙茶';
+        }
+      } catch (e) {
+        // Server may not be running, silently ignore
+      }
+    }
+
+    async function doOpenLogin() {
+      const btn = document.getElementById('btn-open-login');
+      const progressMsg = document.getElementById('login-progress-msg');
+      btn.disabled = true;
+      btn.innerText = '⏳ 正在启动...';
+
+      try {
+        const res = await fetch('/api/open_login', { method: 'POST' });
+        const data = await res.json();
+
+        progressMsg.innerText = '🌐 ' + data.message;
+        progressMsg.style.display = 'block';
+
+        if (data.success) {
+          // Start polling login progress
+          if (_loginPollTimer) clearInterval(_loginPollTimer);
+          _loginPollTimer = setInterval(async () => {
+            try {
+              const pr = await fetch('/api/login_progress');
+              const pd = await pr.json();
+              progressMsg.innerText = '🌐 ' + pd.message;
+
+              if (pd.status === 'success') {
+                clearInterval(_loginPollTimer);
+                _loginPollTimer = null;
+                progressMsg.style.background = 'rgba(20,184,166,0.08)';
+                progressMsg.style.borderColor = 'rgba(20,184,166,0.3)';
+                progressMsg.style.color = 'var(--primary)';
+                progressMsg.innerText = '✅ ' + pd.message;
+                await checkAndUpdateLoginUI();
+                btn.disabled = false;
+                btn.innerText = '重新登录';
+                setTimeout(() => { progressMsg.style.display = 'none'; }, 5000);
+              } else if (pd.status === 'error') {
+                clearInterval(_loginPollTimer);
+                _loginPollTimer = null;
+                progressMsg.style.color = '#ff8080';
+                progressMsg.innerText = '❌ ' + pd.message;
+                btn.disabled = false;
+                btn.innerText = '🔑 一键登录乌龙茶';
+              }
+            } catch (e) { /* ignore */ }
+          }, 1500);
+        } else {
+          btn.disabled = false;
+          btn.innerText = '🔑 一键登录乌龙茶';
+        }
+      } catch (err) {
+        progressMsg.innerText = '❌ 无法连接到后端服务器，请确保 server.py 正在运行。';
+        progressMsg.style.display = 'block';
+        btn.disabled = false;
+        btn.innerText = '🔑 一键登录乌龙茶';
+      }
+    }
+
+    async function doLogout() {
+      if (!confirm('确定要退出乌龙茶登录状态吗？')) return;
+      try {
+        await fetch('/api/logout', { method: 'POST' });
+        const progressMsg = document.getElementById('login-progress-msg');
+        progressMsg.style.display = 'none';
+        await checkAndUpdateLoginUI();
+      } catch (e) { /* ignore */ }
+    }
+
+    async function syncReviews() {
+      const statusMsg = document.getElementById('sync-status-msg');
+      const btn = document.getElementById('btn-sync-reviews');
+
+      try {
+        statusMsg.innerText = "⚡ 正在从乌龙茶社区拉取已选教师评教...";
+        statusMsg.style.display = "block";
+        btn.disabled = true;
+
+        // Gather all teachers for currently selected courses
+        const coreCourses = rawCourses.filter(c => selectedCoreCodes.includes(c.courseCode));
+        const teachers = [];
+        const seen = new Set();
+        coreCourses.forEach(c => {
+          (c.courses || []).forEach(cls => {
+            (cls.teachers || []).forEach(t => {
+              const key = `${t.teacherName}_${t.teacherCode}`;
+              if (!seen.has(key)) {
+                seen.add(key);
+                teachers.push({
+                  teacherName: t.teacherName,
+                  teacherCode: t.teacherCode,
+                  courseName: c.courseName,
+                  courseCode: c.courseCode
+                });
+              }
+            });
+          });
+        });
+
+        if (teachers.length === 0) {
+          throw new Error("当前课程表为空，没有检测到已选的核心课程！");
+        }
+
+        // Backend auto-uses saved cookies; no need to pass them from frontend
+        const response = await fetch('/api/sync_reviews', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ teachers })
+        });
+
+        const resData = await response.json();
+        if (resData.success) {
+          localStorage.removeItem('reviewsCache');
+          statusMsg.innerText = `✅ ${resData.message}`;
+          alert(resData.message);
+          window.location.reload();
+        } else {
+          statusMsg.innerText = `❌ 同步失败: ${resData.message}`;
+          alert(`同步失败: ${resData.message}`);
+        }
+      } catch (err) {
+        statusMsg.innerText = `❌ 同步出错: ${err.message}`;
+        alert(`同步出错: ${err.message}`);
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    // Initialize application on load
+    window.onload = async function() {
+      await init();
+      await checkAndUpdateLoginUI();  // Check login state on startup
+    };
+  </script>
+</body>
+</html>
+

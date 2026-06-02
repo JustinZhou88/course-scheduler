@@ -1,0 +1,3826 @@
+[
+  {
+    "id": 5396,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "艺术与传媒学院",
+    "teacher": "秦川",
+    "rating": {
+      "count": 29,
+      "avg": 5.0
+    },
+    "code": "UGC00701",
+    "name": "星期音乐会",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 7755,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "武装部",
+    "teacher": "郑义炜",
+    "rating": {
+      "count": 28,
+      "avg": 5.0
+    },
+    "code": "36000701",
+    "name": "世界大战与局部战争",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 7762,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "武装部",
+    "teacher": "袁品仕",
+    "rating": {
+      "count": 27,
+      "avg": 5.0
+    },
+    "code": "36002701",
+    "name": "新概念武器",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 7760,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "武装部",
+    "teacher": "郝发辉",
+    "rating": {
+      "count": 24,
+      "avg": 5.0
+    },
+    "code": "36002601",
+    "name": "大学生安全教育",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 1111,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "建筑与城市规划学院",
+    "teacher": "胡炜",
+    "rating": {
+      "count": 17,
+      "avg": 5.0
+    },
+    "code": "02038201",
+    "name": "中西艺术比较(双语)",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 4126,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "医学院",
+    "teacher": "嵇承栋",
+    "rating": {
+      "count": 16,
+      "avg": 5.0
+    },
+    "code": "14097301",
+    "name": "书法艺术与心身健康",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 5914,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "生命科学与技术学院",
+    "teacher": "朱颂成",
+    "rating": {
+      "count": 16,
+      "avg": 5.0
+    },
+    "code": "17034401",
+    "name": "健康与生物化学原理",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 4177,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "医学院",
+    "teacher": "熊冰艳",
+    "rating": {
+      "count": 16,
+      "avg": 5.0
+    },
+    "code": "5000255008101",
+    "name": "大自然的启示",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 5992,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "高松",
+    "rating": {
+      "count": 12,
+      "avg": 5.0
+    },
+    "code": "07225201",
+    "name": "西方哲学史",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 5868,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "生命科学与技术学院",
+    "teacher": "陆东东",
+    "rating": {
+      "count": 12,
+      "avg": 5.0
+    },
+    "code": "17018501",
+    "name": "疾病与分子生物学",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 6023,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "陈曲",
+    "rating": {
+      "count": 10,
+      "avg": 5.0
+    },
+    "code": "07908901",
+    "name": "艺术经典(电影欣赏)",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 8607,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": null,
+    "teacher": "方雅静",
+    "rating": {
+      "count": 10,
+      "avg": 5.0
+    },
+    "code": "00201001",
+    "name": "职业指导",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 4195,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "外国语学院",
+    "teacher": "金玺罡",
+    "rating": {
+      "count": 9,
+      "avg": 5.0
+    },
+    "code": "11011601",
+    "name": "日语二外(上)",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 2103,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "土木工程学院",
+    "teacher": "黄雨",
+    "rating": {
+      "count": 9,
+      "avg": 5.0
+    },
+    "code": "03059601",
+    "name": "地质灾害机理与防治",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 5380,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "艺术与传媒学院",
+    "teacher": "瞿辛佳",
+    "rating": {
+      "count": 8,
+      "avg": 5.0
+    },
+    "code": "60025701",
+    "name": "流行音乐概述",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 6394,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "黄松",
+    "rating": {
+      "count": 7,
+      "avg": 5.0
+    },
+    "code": "07961901",
+    "name": "文化遗产概览",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 6409,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "张振华",
+    "rating": {
+      "count": 7,
+      "avg": 5.0
+    },
+    "code": "07993802",
+    "name": "现代西方哲学",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 4134,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "医学院",
+    "teacher": "杨学",
+    "rating": {
+      "count": 7,
+      "avg": 5.0
+    },
+    "code": "14098201",
+    "name": "中医经典思维与文化赏析",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 8608,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": null,
+    "teacher": "杨璐柳婷",
+    "rating": {
+      "count": 7,
+      "avg": 5.0
+    },
+    "code": "00201501",
+    "name": "大学生职业生涯规划",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 7764,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "武装部",
+    "teacher": "袁品仕",
+    "rating": {
+      "count": 7,
+      "avg": 5.0
+    },
+    "code": "36002801",
+    "name": "国防教育论坛",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 8548,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "创新创业学院",
+    "teacher": "刘春彦",
+    "rating": {
+      "count": 7,
+      "avg": 5.0
+    },
+    "code": "00701201",
+    "name": "初创企业法律实务",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 42576,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "医学院",
+    "teacher": "邹莉玲",
+    "rating": {
+      "count": 6,
+      "avg": 5.0
+    },
+    "code": "14098601",
+    "name": "公共卫生导论",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 5906,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "生命科学与技术学院",
+    "teacher": "顾华",
+    "rating": {
+      "count": 6,
+      "avg": 5.0
+    },
+    "code": "17033001",
+    "name": "影响生活的生物技术",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 8538,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "创新创业学院",
+    "teacher": "许青",
+    "rating": {
+      "count": 6,
+      "avg": 5.0
+    },
+    "code": "00700104",
+    "name": "创新方法与创业基础",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 7761,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "武装部",
+    "teacher": "郝发辉",
+    "rating": {
+      "count": 6,
+      "avg": 5.0
+    },
+    "code": "36002602",
+    "name": "大学生安全教育",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 2642,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "经济与管理学院",
+    "teacher": "于团叶",
+    "rating": {
+      "count": 6,
+      "avg": 5.0
+    },
+    "code": "5000192006001",
+    "name": "上市公司财务报表分析与决策",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 5780,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "汽车学院",
+    "teacher": "薛明喆",
+    "rating": {
+      "count": 6,
+      "avg": 5.0
+    },
+    "code": "5000286001801",
+    "name": "氢能科学与技术",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 7646,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "马克思主义学院",
+    "teacher": "运迪",
+    "rating": {
+      "count": 6,
+      "avg": 5.0
+    },
+    "code": "5000295003101",
+    "name": "乡村振兴的上海图景认知",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 8545,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "创新创业学院",
+    "teacher": "许涛",
+    "rating": {
+      "count": 6,
+      "avg": 5.0
+    },
+    "code": "00701101",
+    "name": "社会创新创业",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 1428,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "建筑与城市规划学院",
+    "teacher": "贺永",
+    "rating": {
+      "count": 5,
+      "avg": 5.0
+    },
+    "code": "02059001",
+    "name": "经典住宅赏析",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 6373,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "李晨",
+    "rating": {
+      "count": 5,
+      "avg": 5.0
+    },
+    "code": "07936301",
+    "name": "考古与人类",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 4128,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "医学院",
+    "teacher": "嵇承栋",
+    "rating": {
+      "count": 5,
+      "avg": 5.0
+    },
+    "code": "14097303",
+    "name": "书法艺术与心身健康",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 5222,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "艺术与传媒学院",
+    "teacher": "秦川",
+    "rating": {
+      "count": 5,
+      "avg": 5.0
+    },
+    "code": "48012201",
+    "name": "音乐艺术概论",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 42913,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "艺术与传媒学院",
+    "teacher": "秦川",
+    "rating": {
+      "count": 5,
+      "avg": 5.0
+    },
+    "code": "48012202",
+    "name": "音乐艺术概论",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 4183,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "医学院",
+    "teacher": "方寅",
+    "rating": {
+      "count": 5,
+      "avg": 5.0
+    },
+    "code": "5000255008401",
+    "name": "生活中的智能可穿戴与健康管理",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 2609,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "经济与管理学院",
+    "teacher": "李海英",
+    "rating": {
+      "count": 5,
+      "avg": 5.0
+    },
+    "code": "01112001",
+    "name": "职业生涯规划与职场能力提升",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 7763,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "武装部",
+    "teacher": "袁品仕",
+    "rating": {
+      "count": 5,
+      "avg": 5.0
+    },
+    "code": "36002702",
+    "name": "新概念武器",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 5985,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "刘昊",
+    "rating": {
+      "count": 4,
+      "avg": 5.0
+    },
+    "code": "07127101",
+    "name": "中国传统文化",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 6020,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "桑子文",
+    "rating": {
+      "count": 4,
+      "avg": 5.0
+    },
+    "code": "07908602",
+    "name": "艺术经典(中国电影评析)",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 6028,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "方用",
+    "rating": {
+      "count": 4,
+      "avg": 5.0
+    },
+    "code": "07911301",
+    "name": "佛教经典与文化",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 6347,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "张娜",
+    "rating": {
+      "count": 4,
+      "avg": 5.0
+    },
+    "code": "07927901",
+    "name": "人文哲学导论",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 7759,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "武装部",
+    "teacher": "曲秀君",
+    "rating": {
+      "count": 4,
+      "avg": 5.0
+    },
+    "code": "36001202",
+    "name": "孙子兵法及其应用",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 5279,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "艺术与传媒学院",
+    "teacher": "蔡涛",
+    "rating": {
+      "count": 4,
+      "avg": 5.0
+    },
+    "code": "5000285003301",
+    "name": "短片创意",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 6434,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "设计创意学院",
+    "teacher": "曹静",
+    "rating": {
+      "count": 4,
+      "avg": 5.0
+    },
+    "code": "5000292001301",
+    "name": "信息可视化设计赏析",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 8621,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": null,
+    "teacher": "陆可心",
+    "rating": {
+      "count": 4,
+      "avg": 5.0
+    },
+    "code": "00213508",
+    "name": "生命的省思——如何过好这一生",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 4065,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "医学院",
+    "teacher": "陈英群",
+    "rating": {
+      "count": 4,
+      "avg": 5.0
+    },
+    "code": "14057401",
+    "name": "中医养生与现代生活",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 27723,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "医学院",
+    "teacher": "袁琼兰",
+    "rating": {
+      "count": 4,
+      "avg": 5.0
+    },
+    "code": "14097501",
+    "name": "神经科学与神经精神疾病",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 5893,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "生命科学与技术学院",
+    "teacher": "陈士超",
+    "rating": {
+      "count": 4,
+      "avg": 5.0
+    },
+    "code": "17031301",
+    "name": "走近生命科学——实验与探索",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 42993,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "生命科学与技术学院",
+    "teacher": "张赫",
+    "rating": {
+      "count": 4,
+      "avg": 5.0
+    },
+    "code": "17032901",
+    "name": "神奇的染色体",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 7583,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "体育教学部",
+    "teacher": "陈涛",
+    "rating": {
+      "count": 4,
+      "avg": 5.0
+    },
+    "code": "32006202",
+    "name": "身体评价与功能训练",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 7731,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "现代农业科学与工程研究院",
+    "teacher": "石惠娴",
+    "rating": {
+      "count": 4,
+      "avg": 5.0
+    },
+    "code": "46002401",
+    "name": "生态农业与食品安全",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 27756,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "医学院",
+    "teacher": "成昱",
+    "rating": {
+      "count": 4,
+      "avg": 5.0
+    },
+    "code": "5000255007401",
+    "name": "奇妙的微观世界与人类健康",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 2606,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "经济与管理学院",
+    "teacher": "邹珊珊",
+    "rating": {
+      "count": 4,
+      "avg": 5.0
+    },
+    "code": "01111003",
+    "name": "公益组织管理与创新",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 7729,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "现代农业科学与工程研究院",
+    "teacher": "司慧萍",
+    "rating": {
+      "count": 4,
+      "avg": 5.0
+    },
+    "code": "46002101",
+    "name": "可持续发展与生态旅游",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 1007,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "女子学院",
+    "teacher": "俞鹰",
+    "rating": {
+      "count": 4,
+      "avg": 5.0
+    },
+    "code": "16005502",
+    "name": "创新思维",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 1077,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "建筑与城市规划学院",
+    "teacher": "刘辉",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "02011401",
+    "name": "篆刻艺术",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 1398,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "建筑与城市规划学院",
+    "teacher": "林怡",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "02050901",
+    "name": "城市色彩",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 6021,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "潘炜",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "07908603",
+    "name": "艺术经典(中国电影评析)",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 42895,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "艺术与传媒学院",
+    "teacher": "卡得丽娅·库尔班",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "18067801",
+    "name": "弦乐合奏",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 42897,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "艺术与传媒学院",
+    "teacher": "海力洪",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "44024001",
+    "name": "科幻电影赏析",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 6438,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "设计创意学院",
+    "teacher": "邹其昌",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "5000292001601",
+    "name": "设计学导论",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 5397,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "艺术与传媒学院",
+    "teacher": "秦川",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "UGC00702",
+    "name": "星期音乐会",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 4064,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "医学院",
+    "teacher": "汪海宏",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "14057201",
+    "name": "人体生理学通识",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 4135,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "医学院",
+    "teacher": "王炎秋",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "14098301",
+    "name": "性与健康",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 42578,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "医学院",
+    "teacher": "邵志华",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "140k0302",
+    "name": "细胞生物学",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 5895,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "生命科学与技术学院",
+    "teacher": "李敏",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "17031501",
+    "name": "Keep Fit——生物学为你助力",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 5915,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "生命科学与技术学院",
+    "teacher": "朱颂成",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "17034402",
+    "name": "健康与生物化学原理",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 5940,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "海洋与地球科学学院",
+    "teacher": "李建如",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "25007902",
+    "name": "天、地、生科学趣谈",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 4178,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "医学院",
+    "teacher": "熊冰艳",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "5000255008102",
+    "name": "大自然的启示",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 29304,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "行政",
+    "teacher": "曾盈",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "00201501",
+    "name": "大学生职业生涯规划",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 8609,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": null,
+    "teacher": "克热木·阿布都米吉提",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "00201502",
+    "name": "大学生职业生涯规划",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 2604,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "经济与管理学院",
+    "teacher": "邹珊珊",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "01111002",
+    "name": "公益组织管理与创新",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 42413,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "经济与管理学院",
+    "teacher": "王旭育",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "01111901",
+    "name": "企业管理概论",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 8075,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "政治与国际关系学院",
+    "teacher": "宋黎磊",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "07033101",
+    "name": "欧盟对外战略",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 8128,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "法学院",
+    "teacher": "沃田",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "07505701",
+    "name": "公司法律制度",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 42883,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "航空航天与力学学院",
+    "teacher": "于涛",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "45027401",
+    "name": "绿色航空",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 4654,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "外国语学院",
+    "teacher": "周滢",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "5000268000302",
+    "name": "意大利语二外（上）",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 8093,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "政治与国际关系学院",
+    "teacher": "沙卫东",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "53004501",
+    "name": "台湾政治经济与海峡两岸关系",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 1420,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "建筑与城市规划学院",
+    "teacher": "黄子硕",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "02056801",
+    "name": "绿色生活与零能耗建筑",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 26564,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "建筑与城市规划学院",
+    "teacher": "张尚武",
+    "rating": {
+      "count": 3,
+      "avg": 5.0
+    },
+    "code": "02056901",
+    "name": "可持续智能城镇化",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 27079,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "经济与管理学院",
+    "teacher": "孙勇",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "01112701",
+    "name": "生活中的逻辑",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 42281,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "建筑与城市规划学院",
+    "teacher": "徐油画",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "02041402",
+    "name": "素描与写生",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 26539,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "建筑与城市规划学院",
+    "teacher": "王珂",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "02050001",
+    "name": "传承与创造：砖木雕的“技”与“艺”",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 6362,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "季蒙",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "07932301",
+    "name": "民国思想史",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 43041,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "余明锋",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "07993102",
+    "name": "西方现代哲学经典",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 26404,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "女子学院",
+    "teacher": "倪诗韵",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "16006201",
+    "name": "古琴入门",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 27757,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "医学院",
+    "teacher": "高秋妮",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "5000255007501",
+    "name": "东方微创美容医学",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 6423,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "陈立新",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "5000290002802",
+    "name": "黑格尔历史哲学",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 1115,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "建筑与城市规划学院",
+    "teacher": "赵铭超",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "02041601",
+    "name": "虚拟体验与自主学习",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 3031,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "材料科学与工程学院",
+    "teacher": "张任远",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "08024802",
+    "name": "改变世界的材料",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 8271,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "化学科学与工程学院",
+    "teacher": "刘梅川",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "12327401",
+    "name": "缤纷化学实验",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 29124,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "化学科学与工程学院",
+    "teacher": "刘亚菲",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "12327401",
+    "name": "缤纷化学实验",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 27577,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "医学院",
+    "teacher": "王兰芳",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "14007601",
+    "name": "公共营养学",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 4131,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "医学院",
+    "teacher": "史玉玲",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "14097901",
+    "name": "皮肤健康与美容",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 4145,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "医学院",
+    "teacher": "李艳娜",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "14107002",
+    "name": "微生物与人类健康",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 7578,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "体育教学部",
+    "teacher": "孙婧瑜",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "32005201",
+    "name": "运动健康处方",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 7579,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "体育教学部",
+    "teacher": "秦黎黎",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "32005301",
+    "name": "运动营养与健康",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 4173,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "医学院",
+    "teacher": "刘芳",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "5000255007601",
+    "name": "环境眼卫生学",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 42980,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "汽车学院",
+    "teacher": "蔡黎明",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "5000286001901",
+    "name": "汽车鉴赏：内行看门道",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 43004,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "生命科学与技术学院",
+    "teacher": "郭光普",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "5000288002501",
+    "name": "自然的艺术：探寻生命之美",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 7585,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "体育教学部",
+    "teacher": "刘佳宁",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "5000293000202",
+    "name": "运动与心理健康",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 27995,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "物理科学与工程学院",
+    "teacher": "张建卫",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "58005701",
+    "name": "从爱因斯坦到霍金的宇宙",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 29241,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "创新创业学院",
+    "teacher": "陈士超",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "00700104",
+    "name": "创新方法与创业基础",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 29243,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "创新创业学院",
+    "teacher": "许青",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "00700106",
+    "name": "创新方法与创业基础",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 2603,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "经济与管理学院",
+    "teacher": "李海英",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "01110601",
+    "name": "解读中国经济发展的密码",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 2605,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "经济与管理学院",
+    "teacher": "邹珊珊",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "01111001",
+    "name": "公益组织管理与创新",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 8073,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "政治与国际关系学院",
+    "teacher": "赵萍丽",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "07017501",
+    "name": "比较政治制度",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 8126,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "法学院",
+    "teacher": "刘春彦",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "07503101",
+    "name": "证券市场与证券法",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 27766,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "外国语学院",
+    "teacher": "朱苗苗",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "11005901",
+    "name": "德国概况",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 27770,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "外国语学院",
+    "teacher": "王欢",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "11014201",
+    "name": "英语语音基础",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 7756,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "武装部",
+    "teacher": "郑义炜",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "36000702",
+    "name": "世界大战与局部战争",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 5781,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "汽车学院",
+    "teacher": "金黎明",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "5000286001802",
+    "name": "氢能科学与技术",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 7594,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "体育教学部",
+    "teacher": "李瑞杰",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "5000293005501",
+    "name": "校园体育与运动竞赛",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 8551,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "创新创业学院",
+    "teacher": "王滨",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "00703201",
+    "name": "历史上的工程",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 27461,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "电子与信息工程学院",
+    "teacher": "陆剑峰",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "10068801",
+    "name": "智能制造与智能工厂概论",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 7749,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "铁道与城市轨道交通研究院",
+    "teacher": "陈岳剑",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "43014802",
+    "name": "大数据背景下的系统健康管理",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 2992,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "环境科学与工程学院",
+    "teacher": "陈家斌",
+    "rating": {
+      "count": 2,
+      "avg": 5.0
+    },
+    "code": "5000202003601",
+    "name": "生态文明和绿色发展",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 28498,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "穆晨",
+    "rating": {
+      "count": 17,
+      "avg": 4.9411764705882355
+    },
+    "code": "07036501",
+    "name": "西方文化史",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 6019,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "潘炜",
+    "rating": {
+      "count": 12,
+      "avg": 4.916666666666667
+    },
+    "code": "07908601",
+    "name": "艺术经典(中国电影评析)",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 4677,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "外国语学院",
+    "teacher": "万晓蒙",
+    "rating": {
+      "count": 12,
+      "avg": 4.916666666666667
+    },
+    "code": "5000268006501",
+    "name": "当代外国文学多维鉴赏",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 4102,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "医学院",
+    "teacher": "韩华",
+    "rating": {
+      "count": 11,
+      "avg": 4.909090909090909
+    },
+    "code": "14081301",
+    "name": "海洋药物与健康",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 7758,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "武装部",
+    "teacher": "曲秀君",
+    "rating": {
+      "count": 18,
+      "avg": 4.888888888888889
+    },
+    "code": "36001201",
+    "name": "孙子兵法及其应用",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 6359,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "谷继明",
+    "rating": {
+      "count": 8,
+      "avg": 4.875
+    },
+    "code": "07931401",
+    "name": "周易概论",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 5280,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "艺术与传媒学院",
+    "teacher": "王伊达",
+    "rating": {
+      "count": 8,
+      "avg": 4.875
+    },
+    "code": "5000285003401",
+    "name": "艺术歌曲中的诗与歌",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 5909,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "生命科学与技术学院",
+    "teacher": "朱云国",
+    "rating": {
+      "count": 8,
+      "avg": 4.875
+    },
+    "code": "17033501",
+    "name": "遗传学与我们的生活",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 5942,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "海洋与地球科学学院",
+    "teacher": "周征宇",
+    "rating": {
+      "count": 22,
+      "avg": 4.863636363636363
+    },
+    "code": "31003001",
+    "name": "中国玉石及玉文化鉴赏",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 29270,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "同济大学国际足球学院",
+    "teacher": "詹炜",
+    "rating": {
+      "count": 7,
+      "avg": 4.857142857142857
+    },
+    "code": "00806601",
+    "name": "足球赏析",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 1152,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "建筑与城市规划学院",
+    "teacher": "俞泳",
+    "rating": {
+      "count": 7,
+      "avg": 4.857142857142857
+    },
+    "code": "02049901",
+    "name": "植物文化与古典园林空间",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 5937,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "海洋与地球科学学院",
+    "teacher": "马婷婷",
+    "rating": {
+      "count": 7,
+      "avg": 4.857142857142857
+    },
+    "code": "25006601",
+    "name": "珠宝鉴赏",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 4113,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "医学院",
+    "teacher": "李琨",
+    "rating": {
+      "count": 7,
+      "avg": 4.857142857142857
+    },
+    "code": "14090001",
+    "name": "疾病探究",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 1008,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "女子学院",
+    "teacher": "樊秀娣",
+    "rating": {
+      "count": 7,
+      "avg": 4.857142857142857
+    },
+    "code": "16006001",
+    "name": "自我认知与人际沟通",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 6017,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "殷小勇",
+    "rating": {
+      "count": 19,
+      "avg": 4.842105263157895
+    },
+    "code": "07908401",
+    "name": "中国思想经典",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 5382,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "艺术与传媒学院",
+    "teacher": "李健",
+    "rating": {
+      "count": 6,
+      "avg": 4.833333333333333
+    },
+    "code": "60026501",
+    "name": "京剧赏析",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 8552,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "创新创业学院",
+    "teacher": "殷俊锋",
+    "rating": {
+      "count": 6,
+      "avg": 4.833333333333333
+    },
+    "code": "00703401",
+    "name": "创业修炼",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 2613,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "经济与管理学院",
+    "teacher": "孙勇",
+    "rating": {
+      "count": 5,
+      "avg": 4.8
+    },
+    "code": "01112701",
+    "name": "生活中的逻辑",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 5984,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "方用",
+    "rating": {
+      "count": 5,
+      "avg": 4.8
+    },
+    "code": "07037001",
+    "name": "道家经典导读",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 27168,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "环境科学与工程学院",
+    "teacher": "黄美荣",
+    "rating": {
+      "count": 5,
+      "avg": 4.8
+    },
+    "code": "05040501",
+    "name": "保健纳豆生物大分子",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 29211,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "数学科学学院",
+    "teacher": "张弢",
+    "rating": {
+      "count": 5,
+      "avg": 4.8
+    },
+    "code": "12226601",
+    "name": "高等数学选讲",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 8624,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "行政",
+    "teacher": "李红",
+    "rating": {
+      "count": 5,
+      "avg": 4.8
+    },
+    "code": "5111121000101",
+    "name": "大学生活与个体心理发展",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 1397,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "建筑与城市规划学院",
+    "teacher": "叶海",
+    "rating": {
+      "count": 5,
+      "avg": 4.8
+    },
+    "code": "02050101",
+    "name": "绿色可持续的城市与建筑创新",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 4781,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "航空航天与力学学院",
+    "teacher": "李立兵",
+    "rating": {
+      "count": 5,
+      "avg": 4.8
+    },
+    "code": "45014301",
+    "name": "超声波检测技术",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 6400,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "计有恺",
+    "rating": {
+      "count": 9,
+      "avg": 4.777777777777778
+    },
+    "code": "07992901",
+    "name": "西方古代哲学经典",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 4132,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "医学院",
+    "teacher": "李永勇",
+    "rating": {
+      "count": 9,
+      "avg": 4.777777777777778
+    },
+    "code": "14098101",
+    "name": "药物史上那些事儿",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 1091,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "建筑与城市规划学院",
+    "teacher": "耿利",
+    "rating": {
+      "count": 4,
+      "avg": 4.75
+    },
+    "code": "02026001",
+    "name": "文化景观艺术分析与鉴赏",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 6397,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "张轩辞",
+    "rating": {
+      "count": 4,
+      "avg": 4.75
+    },
+    "code": "07981001",
+    "name": "中国传统文化",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 5383,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "艺术与传媒学院",
+    "teacher": "李健",
+    "rating": {
+      "count": 4,
+      "avg": 4.75
+    },
+    "code": "60026901",
+    "name": "京昆表演",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 26866,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "土木工程学院",
+    "teacher": "黄鹏",
+    "rating": {
+      "count": 4,
+      "avg": 4.75
+    },
+    "code": "03059901",
+    "name": "风工程概论",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 4721,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "物理科学与工程学院",
+    "teacher": "刘海生",
+    "rating": {
+      "count": 4,
+      "avg": 4.75
+    },
+    "code": "35001001",
+    "name": "音响技术",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 2104,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "土木工程学院",
+    "teacher": "毛无卫",
+    "rating": {
+      "count": 7,
+      "avg": 4.714285714285714
+    },
+    "code": "03059602",
+    "name": "地质灾害机理与防治",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 5284,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "艺术与传媒学院",
+    "teacher": "杨晓林",
+    "rating": {
+      "count": 9,
+      "avg": 4.666666666666667
+    },
+    "code": "60001302",
+    "name": "电影名片鉴赏",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 4191,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "外国语学院",
+    "teacher": "陈弢",
+    "rating": {
+      "count": 9,
+      "avg": 4.666666666666667
+    },
+    "code": "11005902",
+    "name": "德国概况",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 5283,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "艺术与传媒学院",
+    "teacher": "杨晓林",
+    "rating": {
+      "count": 6,
+      "avg": 4.666666666666667
+    },
+    "code": "60001102",
+    "name": "动画名片鉴赏",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 2978,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "环境科学与工程学院",
+    "teacher": "王颖",
+    "rating": {
+      "count": 6,
+      "avg": 4.666666666666667
+    },
+    "code": "05039601",
+    "name": "全球环境展望",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 6372,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "赵千帆",
+    "rating": {
+      "count": 3,
+      "avg": 4.666666666666667
+    },
+    "code": "07936101",
+    "name": "德国哲学",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 6406,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "计有恺",
+    "rating": {
+      "count": 3,
+      "avg": 4.666666666666667
+    },
+    "code": "07993501",
+    "name": "西方哲学史通论",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 6408,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "计有恺",
+    "rating": {
+      "count": 3,
+      "avg": 4.666666666666667
+    },
+    "code": "07993801",
+    "name": "现代西方哲学",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 27725,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "医学院",
+    "teacher": "李艳娜",
+    "rating": {
+      "count": 3,
+      "avg": 4.666666666666667
+    },
+    "code": "14107001",
+    "name": "微生物与人类健康",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 29302,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "行政",
+    "teacher": "徐翠婷",
+    "rating": {
+      "count": 3,
+      "avg": 4.666666666666667
+    },
+    "code": "00201001",
+    "name": "职业指导",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 8540,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "创新创业学院",
+    "teacher": "李慧",
+    "rating": {
+      "count": 3,
+      "avg": 4.666666666666667
+    },
+    "code": "00700106",
+    "name": "创新方法与创业基础",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 8569,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "同济大学国际足球学院",
+    "teacher": "杨璟勇",
+    "rating": {
+      "count": 3,
+      "avg": 4.666666666666667
+    },
+    "code": "00806701",
+    "name": "足球运动与足球现象",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 8129,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "法学院",
+    "teacher": "沃田",
+    "rating": {
+      "count": 3,
+      "avg": 4.666666666666667
+    },
+    "code": "07505702",
+    "name": "公司法律制度",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 8091,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "政治与国际关系学院",
+    "teacher": "栗晓红",
+    "rating": {
+      "count": 3,
+      "avg": 4.666666666666667
+    },
+    "code": "5000325002602",
+    "name": "社会性别与现代社会",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 8158,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "法学院",
+    "teacher": "刘春彦",
+    "rating": {
+      "count": 3,
+      "avg": 4.666666666666667
+    },
+    "code": "52014601",
+    "name": "碳达峰碳中和30·60目标",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 3133,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "交通运输工程学院",
+    "teacher": "傅挺",
+    "rating": {
+      "count": 3,
+      "avg": 4.666666666666667
+    },
+    "code": "15046402",
+    "name": "工程心理学",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 3192,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "交通运输工程学院",
+    "teacher": "黄世泽",
+    "rating": {
+      "count": 3,
+      "avg": 4.666666666666667
+    },
+    "code": "5000227008002",
+    "name": "穿越与洞察：高铁见证下的自主创新之路",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 3030,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "材料科学与工程学院",
+    "teacher": "张任远",
+    "rating": {
+      "count": 8,
+      "avg": 4.625
+    },
+    "code": "08024801",
+    "name": "改变世界的材料",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 5297,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "艺术与传媒学院",
+    "teacher": "魏亮",
+    "rating": {
+      "count": 5,
+      "avg": 4.6
+    },
+    "code": "60012601",
+    "name": "沟通艺术",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 5952,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "海洋与地球科学学院",
+    "teacher": "赵永辉",
+    "rating": {
+      "count": 5,
+      "avg": 4.6
+    },
+    "code": "31014501",
+    "name": "地球物理趣谈",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 6398,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "赵晋超",
+    "rating": {
+      "count": 7,
+      "avg": 4.571428571428571
+    },
+    "code": "07981501",
+    "name": "宗教与文化",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 2977,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "环境科学与工程学院",
+    "teacher": "李新贵",
+    "rating": {
+      "count": 10,
+      "avg": 4.5
+    },
+    "code": "05039401",
+    "name": "全能高分子材料",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 4103,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "医学院",
+    "teacher": "童建华",
+    "rating": {
+      "count": 8,
+      "avg": 4.5
+    },
+    "code": "14081401",
+    "name": "生物力学与现代医学",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 1110,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "建筑与城市规划学院",
+    "teacher": "于幸泽",
+    "rating": {
+      "count": 6,
+      "avg": 4.5
+    },
+    "code": "02038001",
+    "name": "当代艺术评论",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 5293,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "艺术与传媒学院",
+    "teacher": "易宁艳",
+    "rating": {
+      "count": 6,
+      "avg": 4.5
+    },
+    "code": "60009801",
+    "name": "声音塑造—语言表达与歌唱",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 4192,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "外国语学院",
+    "teacher": "吉玫",
+    "rating": {
+      "count": 6,
+      "avg": 4.5
+    },
+    "code": "11006001",
+    "name": "俄语二外(上)",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 79,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "职业技术教育学院",
+    "teacher": "李同吉",
+    "rating": {
+      "count": 4,
+      "avg": 4.5
+    },
+    "code": "49010801",
+    "name": "发展心理学",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 8176,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "测绘与地理信息学院",
+    "teacher": "杨明",
+    "rating": {
+      "count": 4,
+      "avg": 4.5
+    },
+    "code": "5000559001701",
+    "name": "天文测量与深空探测",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 8555,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "创新创业学院",
+    "teacher": "许涛",
+    "rating": {
+      "count": 4,
+      "avg": 4.5
+    },
+    "code": "5000592000101",
+    "name": "创新管理",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 28586,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "周萍萍",
+    "rating": {
+      "count": 2,
+      "avg": 4.5
+    },
+    "code": "07993901",
+    "name": "世界通史",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 28994,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "法学院",
+    "teacher": "卢鹏",
+    "rating": {
+      "count": 2,
+      "avg": 4.5
+    },
+    "code": "5000326000601",
+    "name": "法律诗学",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 29312,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "行政",
+    "teacher": "李红",
+    "rating": {
+      "count": 2,
+      "avg": 4.5
+    },
+    "code": "00213503",
+    "name": "生命的省思——如何过好这一生",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 8266,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "化学科学与工程学院",
+    "teacher": "徐子颉",
+    "rating": {
+      "count": 2,
+      "avg": 4.5
+    },
+    "code": "12322401",
+    "name": "生活化学",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 4133,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "医学院",
+    "teacher": "李永勇",
+    "rating": {
+      "count": 2,
+      "avg": 4.5
+    },
+    "code": "14098102",
+    "name": "药物史上那些事儿",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 42836,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "物理科学与工程学院",
+    "teacher": "王占山",
+    "rating": {
+      "count": 2,
+      "avg": 4.5
+    },
+    "code": "5000281004101",
+    "name": "科学探索之美",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 5976,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "海洋与地球科学学院",
+    "teacher": "薛梅",
+    "rating": {
+      "count": 2,
+      "avg": 4.5
+    },
+    "code": "5000289000501",
+    "name": "自然灾害及宜居地球",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 27033,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "经济与管理学院",
+    "teacher": "唐伟",
+    "rating": {
+      "count": 2,
+      "avg": 4.5
+    },
+    "code": "01092601",
+    "name": "会计学原理",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 8133,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "法学院",
+    "teacher": "刘颖",
+    "rating": {
+      "count": 2,
+      "avg": 4.5
+    },
+    "code": "07801601",
+    "name": "婚姻家庭及财产继承法",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 26906,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "土木工程学院",
+    "teacher": "徐骁青",
+    "rating": {
+      "count": 2,
+      "avg": 4.5
+    },
+    "code": "03137501",
+    "name": "Auto CAD工程制图",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 4291,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "外国语学院",
+    "teacher": "吴建广",
+    "rating": {
+      "count": 9,
+      "avg": 4.444444444444445
+    },
+    "code": "11033501",
+    "name": "文学与哲学：《共产党宣言》",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 8213,
+    "categories": [
+      "通识选修课"
+    ],
+    "department": "联合国环境规划署-同济大学环境与可持续发展学院",
+    "teacher": "吕培明",
+    "rating": {
+      "count": 7,
+      "avg": 4.428571428571429
+    },
+    "code": "70000001",
+    "name": "可持续发展与未来",
+    "credit": 0.0,
+    "category_name": "通识选修课"
+  },
+  {
+    "id": 1409,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "建筑与城市规划学院",
+    "teacher": "姚栋",
+    "rating": {
+      "count": 10,
+      "avg": 4.4
+    },
+    "code": "02053801",
+    "name": "零基础的住宅和城市设计导论",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 1006,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "女子学院",
+    "teacher": "别蓁蓁",
+    "rating": {
+      "count": 5,
+      "avg": 4.4
+    },
+    "code": "16003001",
+    "name": "形体训练",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 2668,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "环境科学与工程学院",
+    "teacher": "胡霞林",
+    "rating": {
+      "count": 5,
+      "avg": 4.4
+    },
+    "code": "05025701",
+    "name": "环境安全与健康知识",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 5966,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "海洋与地球科学学院",
+    "teacher": "田军",
+    "rating": {
+      "count": 5,
+      "avg": 4.4
+    },
+    "code": "31021601",
+    "name": "蓝色海洋中的地球奥秘",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 8606,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "行政",
+    "teacher": "王娇楠",
+    "rating": {
+      "count": 5,
+      "avg": 4.4
+    },
+    "code": "00200902",
+    "name": "大学生创业基础",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 29251,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "创新创业学院",
+    "teacher": "曾彩霞",
+    "rating": {
+      "count": 5,
+      "avg": 4.4
+    },
+    "code": "00701401",
+    "name": "创新创业与知识产权",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 2667,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "环境科学与工程学院",
+    "teacher": "杨长明",
+    "rating": {
+      "count": 5,
+      "avg": 4.4
+    },
+    "code": "05025201",
+    "name": "湿地生态系统保护与管理",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 4766,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "航空航天与力学学院",
+    "teacher": "沈海军",
+    "rating": {
+      "count": 8,
+      "avg": 4.375
+    },
+    "code": "45005601",
+    "name": "航空概论",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 7649,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "马克思主义学院",
+    "teacher": "龚晓莺",
+    "rating": {
+      "count": 8,
+      "avg": 4.375
+    },
+    "code": "54003501",
+    "name": "马克思主义政治经济学",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 4749,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "物理科学与工程学院",
+    "teacher": "柯三黄",
+    "rating": {
+      "count": 9,
+      "avg": 4.333333333333333
+    },
+    "code": "58005801",
+    "name": "超级计算机与并行化计算",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 4218,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "外国语学院",
+    "teacher": "朱宇方",
+    "rating": {
+      "count": 6,
+      "avg": 4.333333333333333
+    },
+    "code": "11031901",
+    "name": "艺术、政治与社会——德国电影百年经典析鉴",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 5891,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "生命科学与技术学院",
+    "teacher": "杨桦",
+    "rating": {
+      "count": 6,
+      "avg": 4.333333333333333
+    },
+    "code": "17031201",
+    "name": "生命的奥秘——从基因说起",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 5911,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "生命科学与技术学院",
+    "teacher": "李敏",
+    "rating": {
+      "count": 3,
+      "avg": 4.333333333333333
+    },
+    "code": "17033602",
+    "name": "中国茶文化—茶叶鉴赏",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 27767,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "外国语学院",
+    "teacher": "伍慧萍",
+    "rating": {
+      "count": 3,
+      "avg": 4.333333333333333
+    },
+    "code": "11005902",
+    "name": "德国概况",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 6410,
+    "categories": [
+      "通识选修课"
+    ],
+    "department": "人文学院",
+    "teacher": "尚静",
+    "rating": {
+      "count": 3,
+      "avg": 4.333333333333333
+    },
+    "code": "07993803",
+    "name": "现代西方哲学",
+    "credit": 0.0,
+    "category_name": "通识选修课"
+  },
+  {
+    "id": 1095,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "建筑与城市规划学院",
+    "teacher": "庄智",
+    "rating": {
+      "count": 3,
+      "avg": 4.333333333333333
+    },
+    "code": "02028301",
+    "name": "绿色建筑",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 6508,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "设计创意学院",
+    "teacher": "邹其昌",
+    "rating": {
+      "count": 7,
+      "avg": 4.285714285714286
+    },
+    "code": "55013401",
+    "name": "工匠文化",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 2089,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "土木工程学院",
+    "teacher": "夏烨",
+    "rating": {
+      "count": 8,
+      "avg": 4.25
+    },
+    "code": "03056601",
+    "name": "数据量化推理",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 6395,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "张尧均",
+    "rating": {
+      "count": 4,
+      "avg": 4.25
+    },
+    "code": "07970601",
+    "name": "后现代主义思潮",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 5384,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "艺术与传媒学院",
+    "teacher": "李健",
+    "rating": {
+      "count": 4,
+      "avg": 4.25
+    },
+    "code": "60027001",
+    "name": "昆曲赏析",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 29308,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "行政",
+    "teacher": "程春兰",
+    "rating": {
+      "count": 4,
+      "avg": 4.25
+    },
+    "code": "00201505",
+    "name": "大学生职业生涯规划",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 28952,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "政治与国际关系学院",
+    "teacher": "陈晋",
+    "rating": {
+      "count": 4,
+      "avg": 4.25
+    },
+    "code": "5000325001701",
+    "name": "人类学的邀请",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 2633,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "经济与管理学院",
+    "teacher": "马卫民",
+    "rating": {
+      "count": 5,
+      "avg": 4.2
+    },
+    "code": "5000192004101",
+    "name": "博弈与社会",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 4703,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "外国语学院",
+    "teacher": "郭婧",
+    "rating": {
+      "count": 8,
+      "avg": 4.0
+    },
+    "code": "5000268013401",
+    "name": "学讲上海话",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 2106,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "土木工程学院",
+    "teacher": "石雪飞",
+    "rating": {
+      "count": 8,
+      "avg": 4.0
+    },
+    "code": "03059801",
+    "name": "漫话桥梁",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 8604,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "团委艺术中心",
+    "teacher": "孔德杰",
+    "rating": {
+      "count": 5,
+      "avg": 4.0
+    },
+    "code": "01700801",
+    "name": "中国竹笛（中级）",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 28547,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "谢志斌",
+    "rating": {
+      "count": 4,
+      "avg": 4.0
+    },
+    "code": "07928001",
+    "name": "爱的哲学与宗教",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 29200,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "数学科学学院",
+    "teacher": "马洪宽",
+    "rating": {
+      "count": 4,
+      "avg": 4.0
+    },
+    "code": "12213101",
+    "name": "博弈论",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 29238,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "创新创业学院",
+    "teacher": "钟之阳",
+    "rating": {
+      "count": 4,
+      "avg": 4.0
+    },
+    "code": "00700101",
+    "name": "创新方法与创业基础",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 1076,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "建筑与城市规划学院",
+    "teacher": "臧伟",
+    "rating": {
+      "count": 4,
+      "avg": 4.0
+    },
+    "code": "02011001",
+    "name": "虚拟现实系统及应用",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 2105,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "土木工程学院",
+    "teacher": "李晓军",
+    "rating": {
+      "count": 4,
+      "avg": 4.0
+    },
+    "code": "03059701",
+    "name": "走进地下空间",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 6425,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "人文学院",
+    "teacher": "杜严勇",
+    "rating": {
+      "count": 4,
+      "avg": 4.0
+    },
+    "code": "5000290002902",
+    "name": "人工智能伦理与法律",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 28517,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "人文学院",
+    "teacher": "沈鸣鸣",
+    "rating": {
+      "count": 3,
+      "avg": 4.0
+    },
+    "code": "07907601",
+    "name": "中国文学经典(古典小说评析)",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 4137,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "医学院",
+    "teacher": "汪浩",
+    "rating": {
+      "count": 3,
+      "avg": 4.0
+    },
+    "code": "14098701",
+    "name": "临床催眠入门",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 42992,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "生命科学与技术学院",
+    "teacher": "杜喜玲",
+    "rating": {
+      "count": 3,
+      "avg": 4.0
+    },
+    "code": "17031101",
+    "name": "微观生物世界",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 6361,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "人文学院",
+    "teacher": "何心鹏",
+    "rating": {
+      "count": 3,
+      "avg": 4.0
+    },
+    "code": "07931501",
+    "name": "茶道跨文化哲学",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 8547,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "创新创业学院",
+    "teacher": "刘涛",
+    "rating": {
+      "count": 3,
+      "avg": 4.0
+    },
+    "code": "00701103",
+    "name": "社会创新创业",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 29481,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "电子与信息工程学院",
+    "teacher": "刘成菊",
+    "rating": {
+      "count": 3,
+      "avg": 4.0
+    },
+    "code": "10072701",
+    "name": "机器人与自动化",
+    "credit": 2.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 3117,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "交通运输工程学院",
+    "teacher": "李兴华",
+    "rating": {
+      "count": 3,
+      "avg": 4.0
+    },
+    "code": "15039702",
+    "name": "交通运输与人类文明",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 43713,
+    "categories": [
+      "人文经典与审美素养"
+    ],
+    "department": "行政",
+    "teacher": "刘志坚",
+    "rating": {
+      "count": 2,
+      "avg": 4.0
+    },
+    "code": "5111121000301",
+    "name": "同济大学史",
+    "credit": 0.0,
+    "category_name": "人文经典与审美素养"
+  },
+  {
+    "id": 29310,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "行政",
+    "teacher": "臧蓓华",
+    "rating": {
+      "count": 2,
+      "avg": 4.0
+    },
+    "code": "00213501",
+    "name": "生命的省思——如何过好这一生",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 27637,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "医学院",
+    "teacher": "张兵波",
+    "rating": {
+      "count": 2,
+      "avg": 4.0
+    },
+    "code": "14066201",
+    "name": "五彩缤纷的发光材料",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 27992,
+    "categories": [
+      "科学探索与生命关怀"
+    ],
+    "department": "物理科学与工程学院",
+    "teacher": "任中洲",
+    "rating": {
+      "count": 2,
+      "avg": 4.0
+    },
+    "code": "58004301",
+    "name": "奇妙的现代物理",
+    "credit": 0.0,
+    "category_name": "科学探索与生命关怀"
+  },
+  {
+    "id": 26540,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "建筑与城市规划学院",
+    "teacher": "象伟宁",
+    "rating": {
+      "count": 2,
+      "avg": 4.0
+    },
+    "code": "02050301",
+    "name": "生态智慧与生态实践",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 6349,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "人文学院",
+    "teacher": "左培颖",
+    "rating": {
+      "count": 2,
+      "avg": 4.0
+    },
+    "code": "07928102",
+    "name": "心理学与人生",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 28552,
+    "categories": [
+      "社会发展与国际视野"
+    ],
+    "department": "人文学院",
+    "teacher": "胡耿丹",
+    "rating": {
+      "count": 2,
+      "avg": 4.0
+    },
+    "code": "07932601",
+    "name": "心理学与人生智慧",
+    "credit": 0.0,
+    "category_name": "社会发展与国际视野"
+  },
+  {
+    "id": 2533,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "经济与管理学院",
+    "teacher": "王海艳",
+    "rating": {
+      "count": 2,
+      "avg": 4.0
+    },
+    "code": "01079202",
+    "name": "风险管理与保险",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 26804,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "土木工程学院",
+    "teacher": "潘子超",
+    "rating": {
+      "count": 2,
+      "avg": 4.0
+    },
+    "code": "03051001",
+    "name": "Python语言与工程计算",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 6504,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "设计创意学院",
+    "teacher": "范斐",
+    "rating": {
+      "count": 2,
+      "avg": 4.0
+    },
+    "code": "55012801",
+    "name": "设计、创新与创业",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  },
+  {
+    "id": 5379,
+    "categories": [
+      "工程能力与创新思维"
+    ],
+    "department": "艺术与传媒学院",
+    "teacher": "赵勇智",
+    "rating": {
+      "count": 2,
+      "avg": 4.0
+    },
+    "code": "60025601",
+    "name": "网站策划与设计",
+    "credit": 0.0,
+    "category_name": "工程能力与创新思维"
+  }
+]
